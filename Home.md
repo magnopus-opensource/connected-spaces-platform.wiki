@@ -1,0 +1,1 @@
+Welcome to the Foundation wiki! You can use the custom nav sidebar to navigate this wiki. 
