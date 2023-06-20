@@ -34,10 +34,10 @@ First of all you'll need to run the following script:
 4. Double click `OlympusFoundation.sln` to open up the Foundation Project in your chosen ide (For this walk through we will be using Rider).
 >  This will take some time but its loaded it should look like this:
 
-> <img src="https://github.com/magnopus/csp-foundation/assets/107475307/8c32f965-9854-4789-b526-1c01c93afd24" width="50%" height="50%">
-5. Select the `ReleaseDLL-CSharp` option in the build configuration settings alongside `x64` click the **Green Hammer** to start the build.
-> <img src="https://github.com/magnopus/csp-foundation/assets/107475307/9adb6fe2-e40e-4c1b-9181-afb631f5cd68" width="30%" height="30%">
+> <img src="https://github.com/magnopus-opensource/csp-foundation/assets/99482500/51855bb6-ce36-42fa-bea7-4fd8a0fac111" width="50%" height="50%">
 
+5. Select the `ReleaseDLL-CSharp` option in the build configuration settings alongside `x64` click the **Green Hammer** to start the build.
+> <img src="https://github.com/magnopus-opensource/csp-foundation/assets/99482500/46cbf030-c099-40fa-af27-c80a53bb2245" width="30%" height="30%">
 
 ## Where is the file output?
 
