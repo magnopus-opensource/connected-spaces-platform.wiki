@@ -1,6 +1,3 @@
-## Prerequisites
-If you need to debug FDN from the WebClient make sure you've got the WebClient setup first by following this page https://magnopus.atlassian.net/wiki/spaces/OL/pages/2042232840/Local+Development+environment+setup
-
 ## Steps
 1. Install the [C/C++ DevTools Support (DWARF)](https://chrome.google.com/webstore/detail/cc%20%20-devtools-support-dwa/pdcpmagijalfljmkmjngeonclgbbannb) Chrome extension.
 2. Enable DWARF support for WASM debugging.
