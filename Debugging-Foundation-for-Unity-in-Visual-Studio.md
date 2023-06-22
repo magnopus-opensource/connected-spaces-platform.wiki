@@ -2,7 +2,7 @@
 
 <br>
 
-1. If you haven't already done so already, read [Getting started](https://github.com/magnopus/csp-foundation/wiki/Getting-started) to get Foundation source cloned and ready to debug.
+1. If you haven't already done so already, read [Getting started](https://github.com/magnopus-opensource/csp-foundation/wiki/Getting-started) to get Foundation source cloned and ready to debug.
 2. Navigate to your local Foundation repository.
 3. Fetch the latest tags.
     - `git fetch --all`
