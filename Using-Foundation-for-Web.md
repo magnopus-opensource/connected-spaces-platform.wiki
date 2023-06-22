@@ -1,6 +1,6 @@
-1. Grab and install the latest version of the com.magnopus.olympus.foundation.web NPM package from [GitHub](https://github.com/magnopus/csp-foundation/packages/1501480).
+1. Grab and install the latest version of the com.magnopus.olympus.foundation.web NPM package from [GitHub](https://github.com/orgs/magnopus-opensource/packages?repo_name=csp-foundation).
 2. Import the Foundation for Web module:
-    - `import * as Olympus from './node_modules/@magnopus/csp-foundation/olympus.foundation.js';`
+    - `import * as Olympus from './node_modules/@magnopus-opensource/csp-foundation/olympus.foundation.js';`
 3. Await `Olympus.ready()`, passing `true` to load the Debug build of Foundation, and `false` or no value to load the Release build:
     - `await Olympus.ready(true);`
 4. If needed, custom paths for the WASM files are supported. e.g.
