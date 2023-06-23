@@ -12,6 +12,7 @@
 * Documentation
   * [API Reference](https://builds.magnoboard.com/foundation-docs/index.html)
   * [Wrapper Generator specifications](https://github.com/magnopus/csp-foundation/wiki/Wrapper-Generator-specifications)
+  * [Branching Strategy - Gitflow](https://github.com/magnopus-opensource/csp-foundation/wiki/Branching-Strategy-%E2%80%90-GitFlow)
 
 * Testing
   * [Functional Test Locations](https://github.com/magnopus/csp-foundation/wiki/Functional-Test-Locations)
