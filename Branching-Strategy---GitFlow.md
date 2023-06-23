@@ -1,5 +1,3 @@
-# Branching Strategy - GitFlow
-
 The Connected Spaces Platform team has adopted the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
 
 ## Branches
