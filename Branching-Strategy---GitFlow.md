@@ -1,0 +1,36 @@
+# Branching Strategy - GitFlow
+
+The Connected Spaces Platform team has adopted the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
+
+## Branches
+
+### develop
+
+The develop branch serves as the main branch for ongoing development. It is locked to direct commits, and all new features and fixes will land in this branch after undergoing the Pull Request (PR) approval process.
+
+### staging
+
+The staging branch is used for preparing release candidates. Features and fixes from the develop branch are cherry-picked and merged into the staging branch using the standard PR approval process. The staging branch can also serve as a testing platform for Quality Assurance (QA) purposes. Additionally, client teams can build new features against the proposed upcoming release code in this branch.
+
+### main
+
+The main branch is used almost exclusively for hosting release versions of the Foundation Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties. It is encouraged that third-party development takes place against a release version on this branch, ideally the latest available version.
+
+## Branching Workflow
+
+The GitFlow branching workflow provides a structured approach to managing the development process. Here is a high-level overview of the workflow:
+
+* **Feature Development:** Developers create feature branches off the develop branch for implementing new features. Once the feature is complete, they initiate a PR to merge the feature branch back into develop.
+
+* **Release Preparation:** When the develop branch reaches a stable state with the desired set of features and fixes, a release is prepared. A new release branch is created from develop and named accordingly (e.g., release/1.0.0). Further bug fixes and fine-tuning specific to the release candidate occur in this branch.
+
+* **Testing and QA:** The staging branch is used as a testing platform for QA purposes. QA team members can validate the release candidate and provide feedback.
+
+* **Release Deployment:** After all necessary changes and bug fixes have been made in the release branch (release/1.0.0), it is merged into both staging and main. A new tag is created on main to mark the release version (e.g., v1.0.0).
+
+* **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from main to address the issue. Once the hotfix is complete, it is merged back into main and staging, and a new tag is created on main to mark the updated release version.
+
+See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time:
+<p align="center">
+<img src="https://nvie.com/img/git-model@2x.png" alt="An image of the GitFlow model" width="50%" margin="auto"/>
+</p>
