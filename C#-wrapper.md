@@ -8,18 +8,18 @@ Table of Contents
 - [Return types](#return-types)
   * [Primitives](#primitives)
   * [Classes](#classes-1)
-  * [`oly_common::String`](#oly_commonstring)
+  * [`csp::common::String`](#csp::commonstring)
 - [Parameter types](#parameter-types)
   * [Primitives](#primitives-1)
 ***
 
 ## General rules
-* The root namespace of the C# wrapper should be `Olympus.Foundation`.
+* The root namespace of the C# wrapper should be `Csp`.
 
 ## Classes
 * All classes without a base type should inherit from `NativeClassWrapper`.
-  * The exception to this is classes marked with `OLY_INTERFACE`, which should have no base type.
-* All classes marked with `OLY_INTERFACE` should be wrapped as C# interfaces.
+  * The exception to this is classes marked with `CSP_INTERFACE`, which should have no base type.
+* All classes marked with `CSP_INTERFACE` should be wrapped as C# interfaces.
 
 ## Template classes
 * Template classes should be wrapped as C# generic classes.
@@ -44,19 +44,19 @@ Table of Contents
 * By-value return types should be kept as-is.
   ```c++
   // C++
-  namespace oly {
-    OLY_API int32_t GetPrimitiveByValue();
+  namespace csp {
+    CSP_API int32_t GetPrimitiveByValue();
   }
   ```
   ``` c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern int oly_GetPrimitiveByValue();
+      static extern int csp_GetPrimitiveByValue();
 
       public int GetPrimitiveByValue() {
-        return oly_GetPrimitiveByValue();
+        return csp_GetPrimitiveByValue();
       }
     }
   }
@@ -65,19 +65,19 @@ Table of Contents
 * Non-const pointer and reference return types should be returned as `Ref<T>`.
   ```c++
   // C++
-  namespace oly {
-    OLY_API int32_t& GetPrimitiveByReference();
+  namespace csp {
+    CSP_API int32_t& GetPrimitiveByReference();
   }
   ```
   ``` c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern IntPtr oly_GetPrimitiveByReference();
+      static extern IntPtr csp_GetPrimitiveByReference();
 
       public Ref<int> GetPrimitiveByReference() {
-        return new Ref<int>(oly_GetPrimitiveByReference());
+        return new Ref<int>(csp_GetPrimitiveByReference());
       }
     }
   }
@@ -86,19 +86,19 @@ Table of Contents
 * Const pointer or reference return types should be passed by value.
   ```c++
   // C++
-  namespace oly {
-    OLY_API const int32_t* GetPrimitiveByConstPointer();
+  namespace csp {
+    CSP_API const int32_t* GetPrimitiveByConstPointer();
   }
   ```
   ``` c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern int oly_GetPrimitiveByConstPointer();
+      static extern int csp_GetPrimitiveByConstPointer();
 
       public int GetPrimitiveByConstPointer() {
-        return oly_GetPrimitiveByConstPointer();
+        return csp_GetPrimitiveByConstPointer();
       }
     }
   }
@@ -110,45 +110,45 @@ Table of Contents
 * The returned pointer should be passed to the class' `internal` constructor.
   ```c++
   // C++
-  namespace oly {
-    OLY_API oly::MyClass& GetClassByReference();
+  namespace csp {
+    CSP_API MyClass& GetClassByReference();
   }
   ```
   ```c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern NativePointer oly_GetClassByReference();
+      static extern NativePointer csp_GetClassByReference();
 
-      public Olympus.Foundation.MyClass GetClassByReference() {
-        return new Olympus.Foundation.MyClass(oly_GetClassByReference());
+      public Csp.MyClass GetClassByReference() {
+        return new Csp.MyClass(csp_GetClassByReference());
       }
     }
   }
   ```
 
-### `oly_common::String`
+### `csp::common::String`
 
-* String returns should be converted to a C# string using `WrapperHelper.NativeUTF8ToString()`. The pointer returned from the C interface should then freed with `Foundation.Free()`.
+* String returns should be converted to a C# string using `WrapperHelper.NativeUTF8ToString()`. The pointer returned from the C interface should then freed with `Global.Free()`.
   ```c++
   // C++
-  namespace oly {
-    OLY_API oly_common::String GetStringByValue();
+  namespace csp {
+    CSP_API csp::common::String GetStringByValue();
   }
   ```
   ```c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern IntPtr oly_GetStringByValue();
+      static extern IntPtr csp_GetStringByValue();
 
       public string GetStringByValue() {
-        var result = oly_GetStringByValue();
+        var result = csp_GetStringByValue();
 
         var stringResult = WrapperHelper.NativeUTF8ToString(result);
-        Foundation.Free(result);
+        Global.Free(result);
 
         return stringResult;
       }
@@ -164,61 +164,61 @@ Table of Contents
 * By-value parameter types should be kept as-is.
   ```c++
   // C++
-  namespace oly {
-    OLY_API void SetPrimitiveByValue(int32_t Value);
+  namespace csp {
+    CSP_API void SetPrimitiveByValue(int32_t Value);
   }
   ```
   ```c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern void oly_SetPrimitiveByValue(int value);
+      static extern void csp_SetPrimitiveByValue(int value);
 
       public void SetPrimitiveByValue(int value) {
-        oly_SetPrimitiveByValue(value);
+        csp_SetPrimitiveByValue(value);
       }
     }
   }
   ```
 
-* Non-const reference parameter types marked with `OLY_OUT` should be passed as out parameters.
+* Non-const reference parameter types marked with `CSP_OUT` should be passed as out parameters.
   ```c++
   // C++
-  namespace oly {
-    OLY_API void GetPrimitiveByOut(OLY_OUT int32_t& OutValue);
+  namespace csp {
+    CSP_API void GetPrimitiveByOut(CSP_OUT int32_t& OutValue);
   }
   ```
   ```c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern void oly_GetPrimitiveByOut(out int outValue);
+      static extern void csp_GetPrimitiveByOut(out int outValue);
 
       public void GetPrimitiveByOut(out int outValue) {
-        oly_SetPrimitiveByValue(out outValue);
+        csp_SetPrimitiveByValue(out outValue);
       }
     }
   }
   ```
 
-* Non-const reference parameter types marked with `OLY_IN_OUT` should be passed as ref parameters.
+* Non-const reference parameter types marked with `CSP_IN_OUT` should be passed as ref parameters.
   ```c++
   // C++
-  namespace oly {
-    OLY_API void SetPrimitiveByInGetByOut(OLY_IN_OUT int32_t& InOutValue);
+  namespace csp {
+    CSP_API void SetPrimitiveByInGetByOut(CSP_IN_OUT int32_t& InOutValue);
   }
   ```
   ```c#
   // C#
-  namespace Olympus.Foundation {
-    public static class Foundation {
+  namespace Csp {
+    public static class Global {
       [DllImport("OlympusFoundation.dll")]
-      static extern void oly_SetPrimitiveByInGetByOut(ref int inOutValue);
+      static extern void csp_SetPrimitiveByInGetByOut(ref int inOutValue);
 
       public void SetPrimitiveByInGetByOut(ref int inOutValue) {
-        oly_SetPrimitiveByInGetByOut(ref inOutValue);
+        csp_SetPrimitiveByInGetByOut(ref inOutValue);
       }
     }
   }
