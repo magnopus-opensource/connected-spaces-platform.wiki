@@ -12,7 +12,7 @@ The staging branch is used for preparing release candidates. Features and fixes 
 
 ### main
 
-The main branch is used almost exclusively for hosting release versions of the Foundation Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties. It is encouraged that third-party development takes place against a release version on this branch, ideally the latest available version.
+The main branch is used almost exclusively for hosting release versions of the Connected Spaces Platform Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties. It is encouraged that third-party development takes place against a release version on this branch, ideally the latest available version.
 
 ## Branching Workflow
 
@@ -26,7 +26,7 @@ The GitFlow branching workflow provides a structured approach to managing the de
 
 * **Release Deployment:** After all necessary changes and bug fixes have been made in the release branch (release/1.0.0), it is merged into both staging and main. A new tag is created on main to mark the release version (e.g., v1.0.0).
 
-* **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from main to address the issue. Once the hotfix is complete, it is merged back into main and staging, and a new tag is created on main to mark the updated release version.
+* **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from main to address the issue. Once the hotfix is complete, it is merged back into main and develop/staging based on circumstances at the time. A new tag is created on main to mark the updated hotfix release version.
 
 See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time:
 <p align="center">
