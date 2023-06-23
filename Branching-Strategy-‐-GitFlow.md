@@ -20,11 +20,11 @@ The GitFlow branching workflow provides a structured approach to managing the de
 
 * **Feature Development:** Developers create feature branches off the develop branch for implementing new features. Once the feature is complete, they initiate a PR to merge the feature branch back into develop.
 
-* **Release Preparation:** When the develop branch reaches a stable state with the desired set of features and fixes, a release is prepared. A new release branch is created from develop and named accordingly (e.g., release/1.0.0). Further bug fixes and fine-tuning specific to the release candidate occur in this branch.
+* **Release Preparation:** When the develop branch reaches a stable state with the desired set of features and fixes, a release is prepared by pushing the develop branch up to staging. Any further features or bugfixes can be cherry-picked an pushed via PR to staging to iterate on the release candidate.
 
 * **Testing and QA:** The staging branch is used as a testing platform for QA purposes. QA team members can validate the release candidate and provide feedback.
 
-* **Release Deployment:** After all necessary changes and bug fixes have been made in the release branch (release/1.0.0), it is merged into both staging and main. A new tag is created on main to mark the release version (e.g., v1.0.0).
+* **Release Deployment:** After all necessary changes and bug fixes have been made to the staging branch, and it has been deemed to be stable and fulfil its goals (QA approval, feature requirements, specific ticket resolutions etc), it is merged into main via PR. A new tag is created on main to mark the release version (e.g., v1.0.0).
 
 * **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from main to address the issue. Once the hotfix is complete, it is merged back into main and develop/staging based on circumstances at the time. A new tag is created on main to mark the updated hotfix release version.
 
