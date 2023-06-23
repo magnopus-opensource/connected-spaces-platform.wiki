@@ -8,13 +8,13 @@ Table of Contents
 - [Return types](#return-types)
   * [Primitives](#primitives)
   * [Classes](#classes-1)
-  * [`oly_common::String`](#oly_commonstring)
+  * [`csp::common::String`](#cspcommonstring)
 - [Parameter types](#parameter-types)
   * [Primitives](#primitives-1)
 ***
 
 ## General rules
-* All functions in the C interface should be marked with `OLY_C_API` instead of `OLY_API`. This is to accommodate Emscripten's requirements for exported functions in the WASM binary.
+* All functions in the C interface should be marked with `CSP_C_API` instead of `CSP_API`. This is to accommodate Emscripten's requirements for exported functions in the WASM binary.
 
 ## Classes
 * All public fields and functions should be wrapped.
@@ -31,65 +31,65 @@ Table of Contents
 * By-value return types should be kept as-is.
   ```c++
   // C++
-  namespace oly {
-      OLY_API int32_t GetPrimitiveByValue();
+  namespace csp {
+      CSP_API int32_t GetPrimitiveByValue();
   }
 
   // C
-  OLY_C_API int32_t oly_GetPrimitiveByValue() {
-      return oly::GetPrimitiveByValue();
+  CSP_C_API int32_t csp_GetPrimitiveByValue() {
+      return csp::GetPrimitiveByValue();
   }
   ```
 
 * Non-const pointer return types should be kept as-is.
   ```c++
   // C++
-  namespace oly {
-      OLY_API int32_t* GetPrimitiveByPointer();
+  namespace csp {
+      CSP_API int32_t* GetPrimitiveByPointer();
   }
 
   // C
-  OLY_C_API int32_t* oly_GetPrimitiveByPointer() {
-      return oly::GetPrimitiveByPointer();
+  CSP_C_API int32_t* csp_GetPrimitiveByPointer() {
+      return csp::GetPrimitiveByPointer();
   }
   ```
 
 * Const pointer return types should be returned by value.
   ```c++
   // C++
-  namespace oly {
-      OLY_API const int32_t* GetPrimitiveByConstPointer();
+  namespace csp {
+      CSP_API const int32_t* GetPrimitiveByConstPointer();
   }
 
   // C
-  OLY_C_API int32_t oly_GetPrimitiveByConstPointer() {
-      return *oly::GetPrimitiveByConstPointer();
+  CSP_C_API int32_t csp_GetPrimitiveByConstPointer() {
+      return *csp::GetPrimitiveByConstPointer();
   }
   ```
 
 * Non-const reference return types should be returned as a pointer.
   ```c++
   // C++
-  namespace oly {
-      OLY_API int32_t& GetPrimitiveByReference();
+  namespace csp {
+      CSP_API int32_t& GetPrimitiveByReference();
   }
 
   // C
-  OLY_C_API int32_t* oly_GetPrimitiveByReference() {
-      return &oly::GetPrimitiveByReference();
+  CSP_C_API int32_t* csp_GetPrimitiveByReference() {
+      return &csp::GetPrimitiveByReference();
   }
   ```
 
 * Const reference return types should be returned by value.
   ```c++
   // C++
-  namespace oly {
-      OLY_API const int32_t& GetPrimitiveByConstReference();
+  namespace csp {
+      CSP_API const int32_t& GetPrimitiveByConstReference();
   }
 
   // C
-  OLY_C_API int32_t oly_GetPrimitiveByConstReference() {
-      return oly::GetPrimitiveByConstReference();
+  CSP_C_API int32_t csp_GetPrimitiveByConstReference() {
+      return csp::GetPrimitiveByConstReference();
   }
   ```
 
@@ -98,16 +98,16 @@ Table of Contents
 * A copy should be made on the heap for classes returned by value, and `NativePointer.OwnsOwnData` should be `true`.
   ```c++
   // C++
-  namespace oly {
+  namespace csp {
       class ExampleClass;
 
-      OLY_API ExampleClass GetClassByValue();
+      CSP_API ExampleClass GetClassByValue();
   }
 
   // C
-  OLY_C_API NativePointer oly_GetClassByValue() {
+  CSP_C_API NativePointer csp_GetClassByValue() {
       return NativePointer {
-          OLY_NEW oly::ExampleClass(oly::GetClassByValue()),
+          CSP_NEW csp::ExampleClass(csp::GetClassByValue()),
           true
       };
   }
@@ -116,16 +116,16 @@ Table of Contents
 * Non-const pointers should be returned with `NativePointer.OwnsOwnData` set to `false`.
   ```c++
   // C++
-  namespace oly {
+  namespace csp {
       class ExampleClass;
 
-      OLY_API ExampleClass* GetClassByPointer();
+      CSP_API ExampleClass* GetClassByPointer();
   }
 
   // C
-  OLY_C_API NativePointer oly_GetClassByPointer() {
+  CSP_C_API NativePointer csp_GetClassByPointer() {
       return NativePointer {
-          oly::GetClassByPointer(),
+          csp::GetClassByPointer(),
           false
       };
   }
@@ -134,16 +134,16 @@ Table of Contents
 * A copy should be made on the heap for classes returned by const pointer, and `NativePointer.OwnsOwnData` should be `true`.
   ```c++
   // C++
-  namespace oly {
+  namespace csp {
       class ExampleClass;
 
-      OLY_API const ExampleClass* GetClassByConstPointer();
+      CSP_API const ExampleClass* GetClassByConstPointer();
   }
 
   // C
-  OLY_C_API NativePointer oly_GetClassByConstPointer() {
+  CSP_C_API NativePointer csp_GetClassByConstPointer() {
       return NativePointer {
-          OLY_NEW oly::ExampleClass(*oly::GetClassByConstPointer()),
+          CSP_NEW csp::ExampleClass(*csp::GetClassByConstPointer()),
           true
       };
   }
@@ -152,16 +152,16 @@ Table of Contents
 * Non-const references should be returned by pointer with `NativePointer.OwnsOwnData` set to `false`.
   ```c++
   // C++
-  namespace oly {
+  namespace csp {
       class ExampleClass;
 
-      OLY_API ExampleClass& GetClassByReference();
+      CSP_API ExampleClass& GetClassByReference();
   }
 
   // C
-  OLY_C_API NativePointer oly_GetClassByReference() {
+  CSP_C_API NativePointer csp_GetClassByReference() {
       return NativePointer {
-          &oly::GetClassByReference(),
+          &csp::GetClassByReference(),
           false
       };
   }
@@ -170,43 +170,43 @@ Table of Contents
 * A copy should be made on the heap for classes returned by const reference, and `NativePointer.OwnsOwnData` should be `true`.
   ```c++
   // C++
-  namespace oly {
-      class OLY_API ExampleClass {};
+  namespace csp {
+      class CSP_API ExampleClass {};
 
-      OLY_API const ExampleClass& GetClassByConstReference();
+      CSP_API const ExampleClass& GetClassByConstReference();
   }
 
   // C
-  OLY_C_API NativePointer oly_GetClassByConstReference() {
+  CSP_C_API NativePointer csp_GetClassByConstReference() {
       return NativePointer {
-          OLY_NEW oly::ExampleClass(oly::GetClassByConstReference()),
+          CSP_NEW csp::ExampleClass(csp::GetClassByConstReference()),
           true
       };
   }
   ```
 
-### `oly_common::String`
+### `csp::common::String`
 * For Strings returned by value or by const-reference, a copy of the underlying C-string should be made on the heap and returned. The caller is responsible for freeing the memory allocated during the copy.
   ```c++
   // C++
-  namespace oly {
-      OLY_API oly_common::String GetStringByValue();
-      OLY_API const oly_common::String& GetStringByConstReference();
+  namespace csp {
+      CSP_API csp::common::String GetStringByValue();
+      CSP_API const csp::common::String& GetStringByConstReference();
   }
 
   // C
-  OLY_C_API char* oly_GetStringByValue() {
-      auto Value = oly::GetStringByValue();
-      auto Buf = (char*)oly_memory::DllAlloc(Value.Length() + 1);
+  CSP_C_API char* csp_GetStringByValue() {
+      auto Value = csp::GetStringByValue();
+      auto Buf = (char*)csp::memory::DllAlloc(Value.Length() + 1);
       std::memcpy(Buf, Value.c_str(), Value.Length());
       Buf[Value.Length()] = '\0';
 
       return Buf;
   }
 
-  OLY_C_API NativePointer oly_GetStringByConstReference() {
-      const auto& Value = oly::GetStringByConstReference();
-      auto Buf = (char*)oly_memory::DllAlloc(Value.Length() + 1);
+  CSP_C_API NativePointer csp_GetStringByConstReference() {
+      const auto& Value = csp::GetStringByConstReference();
+      auto Buf = (char*)csp::memory::DllAlloc(Value.Length() + 1);
       std::memcpy(Buf, Value.c_str(), Value.Length());
       Buf[Value.Length()] = '\0';
 
@@ -222,40 +222,40 @@ Table of Contents
 * By-value parameter types should be kept as-is.
   ```c++
   // C++
-  namespace oly {
-      OLY_API void SetPrimitiveByValue(int32_t Value);
+  namespace csp {
+      CSP_API void SetPrimitiveByValue(int32_t Value);
   }
 
   // C
-  OLY_C_API void oly_SetPrimitiveByValue(int32_t Value) {
-      oly::SetPrimitiveByValue(Value);
+  CSP_C_API void csp_SetPrimitiveByValue(int32_t Value) {
+      csp::SetPrimitiveByValue(Value);
   }
   ```
 
-* Non-const reference parameter types marked with `OLY_OUT` should be passed by pointer.
+* Non-const reference parameter types marked with `CSP_OUT` should be passed by pointer.
   ```c++
   // C++
-  namespace oly {
-      OLY_API void GetPrimitiveByOut(OLY_OUT int32_t& OutValue);
+  namespace csp {
+      CSP_API void GetPrimitiveByOut(CSP_OUT int32_t& OutValue);
   }
 
   // C
-  OLY_C_API void oly_GetPrimitiveByOut(int32_t* OutValue) {
-      oly::GetPrimitiveByOut(&OutValue);
+  CSP_C_API void csp_GetPrimitiveByOut(int32_t* OutValue) {
+      csp::GetPrimitiveByOut(&OutValue);
   }
   ```
 
-* Non-const reference parameter types marked with `OLY_IN_OUT` should be passed by pointer.
+* Non-const reference parameter types marked with `CSP_IN_OUT` should be passed by pointer.
   ```c++
   // C++
-  namespace oly {
-      OLY_API void SetPrimitiveByInGetByOut(OLY_IN_OUT int32_t& InOutValue);
+  namespace csp {
+      CSP_API void SetPrimitiveByInGetByOut(CSP_IN_OUT int32_t& InOutValue);
   }
 
   // C
-  OLY_C_API void SetPrimitiveByInGetByOut(int32_t* InOutValue) {
-      oly::SetPrimitiveByInGetByOut(&InOutValue);
+  CSP_C_API void SetPrimitiveByInGetByOut(int32_t* InOutValue) {
+      csp::SetPrimitiveByInGetByOut(&InOutValue);
   }
   ```
 
-* Pointer primitive types, const reference primitive types, and non-const primitive reference types not marked with `OLY_OUT` or `OLY_IN_OUT` are not supported as parameters.
+* Pointer primitive types, const reference primitive types, and non-const primitive reference types not marked with `CSP_OUT` or `CSP_IN_OUT` are not supported as parameters.
