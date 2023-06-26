@@ -8,7 +8,7 @@
 CD to `Tests/Web/html` and run `npm install`. This will install the com.magnopus.olympus.foundation.web package.
 
 ## Running Tests
-Run `Tests/Web/main.py`. This can be done manually, or from VSCode using the below `launch.json` (save it to `<olympus_foundation_repo>/Tests/Web/.vscode/`):
+Run `Tests/Web/main.py`. This can be done manually, or from VSCode using the below `launch.json` (save it to `<connected_spaces_platform_repo>/Tests/Web/.vscode/`):
 
 ```json
 {
@@ -32,7 +32,7 @@ Run `Tests/Web/main.py`. This can be done manually, or from VSCode using the bel
 Individual tests can be selected to run by passing the test name to the script with the `-t` flag. Test names are in the form `TestSuiteName.TestName`. Entire test suites can also be run by passing the test suite name with the `-t` flag. Multiple `-t` flags can be passed, with each one adding another test or test suite to be run. For example, to run all UserSystem tests and the CreateSpace test, you can pass `-t=UserSystemTests -t=SpaceSystemTests.CreateSpaceTest` to main.py.
 
 ## Running Tests on a Local Build of Foundation
-After you have run the commands in [Build Foundation on Web locally](https://github.com/magnopus-opensource/csp-foundation/wiki/Building-Foundation-for-Web-locally), you can replace the files in `Tests/Web/html/node_modules/@magnopus/com.magnopus.olympus.foundation.web/` with the WASM wrapper Foundation files in `Tools/WrapperGenerator/Output/TypeScript`. <br>
+After you have run the commands in [Build Foundation on Web locally](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-Web-locally), you can replace the files in `Tests/Web/html/node_modules/@magnopus/com.magnopus.olympus.foundation.web/` with the WASM wrapper Foundation files in `Tools/WrapperGenerator/Output/TypeScript`. <br>
 **In addition** you will have to copy the WASM binaries to the corresponding Tests Release/Debug folder. <br>
 For instance: if you've built the debug Foundation version you will have to copy all the files from `Library/Binaries/wasm/Debug` into `Tests/Web/html/node_modules/@magnopus/com.magnopus.olympus.foundation.web/Debug`.<br>
 **NOTE**: If you'll be testing next locally, 
