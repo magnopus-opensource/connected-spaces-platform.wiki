@@ -26,12 +26,12 @@ Windows: Docker-Desktop is known to have issues with WSL so some further steps a
 ## Build Instructions
 Build instructions for the Olympus Foundation project are below.
 First of all you'll need to run the following script:
-1. Clone the Olympus Foundation Repositiory `git clone --recurse-submodules https://github.com/magnopus-opensource/csp-foundation.git`.
+1. Clone the Olympus Foundation Repositiory `git clone --recurse-submodules https://github.com/magnopus-opensource/connected-spaces-platform.git`.
 2. Open PowerShell as Administrator and run `install_prerequisites.ps1` to install Prerequisites if you haven't already.
 > If you would like to run docker-desktop using wsl please make sure sure you follow **Running docker-desktop with WSL2** above .
 3. Open Command Line and run `generate_solution.bat` to generate the Foundation solution.
  > If you get an error with premake not found, this is the first module built so you'll need to checkout the submodules with `git submodule update --init --recursive`.
-4. Double click `OlympusFoundation.sln` to open up the Foundation Project in your chosen ide (For this walk through we will be using Rider).
+4. Double click `OlympusFoundation.sln` to open up the Foundation Project in your chosen IDE (For this walk through we will be using Rider).
 >  This will take some time but its loaded it should look like this:
 
 > <img src="https://github.com/magnopus-opensource/csp-foundation/assets/99482500/9ed0132e-6b7d-416d-8d97-3f7ae6358527" width="50%" height="50%">
