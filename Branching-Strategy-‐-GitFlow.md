@@ -14,19 +14,55 @@ The staging branch is used for preparing release candidates. Features and fixes 
 
 The main branch is used almost exclusively for hosting release versions of the Connected Spaces Platform Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties. It is encouraged that third-party development takes place against a release version on this branch, ideally the latest available version.
 
+### Feature Branches
+
+Despite the name, these could be for bugs, documentation changes, test changes, or any change needed to the codebase. But they all follow the same conventions and standards.
+These branches are to be made as and when they are needed, though they must follow specific naming patterns.
+If the work being done is based on a Jira ticket, you will need the ticket ID to name the branch.
+
+Ticket-ID_Title_Example
+
+* Ticket ID - This should be a Jira ticket ID, such as TIC-267, or TC-3012. If there is no ticket for the work, you may put NT-0.
+
+* Title - The title should summarise the work being done in the branch, it should not be overly long or too technical, but it should give the general reader an idea of the branches purpose. Any spaces that would be in the branch title, should be replaced with underscores (_).
+
+Example branch names:
+
+* NT-0_hotfixing_token_refresh_expiry_failure
+* TIC-456_Adding_Geolocation_System
+* TIC-5398_Creating_new_doxygen_pages
+
 ## Branching Workflow
 
 The GitFlow branching workflow provides a structured approach to managing the development process. Here is a high-level overview of the workflow:
 
-* **Feature Development:** Developers create feature branches off the develop branch for implementing new features. Once the feature is complete, they initiate a PR to merge the feature branch back into develop.
+* **Feature Development:** Developers create feature branches off the `develop` branch for implementing new features. Once the feature is complete, they initiate a PR to merge the feature branch back into `develop`.
 
-* **Release Preparation:** When the develop branch reaches a stable state with the desired set of features and fixes, a release is prepared by pushing the develop branch up to staging. Any further features or bugfixes can be cherry-picked an pushed via PR to staging to iterate on the release candidate.
+* **Release Preparation:** When the `develop` branch reaches a stable state with the desired set of features and fixes, a release is prepared by pushing the `develop` branch up to `staging`. Any further features or bugfixes can be pushed from `develop` via PR to `staging` to iterate on the release candidate.
 
-* **Testing and QA:** The staging branch is used as a testing platform for QA purposes. QA team members can validate the release candidate and provide feedback.
+* **Testing and QA:** The `staging` branch is used as a testing platform for QA purposes. QA team members can validate the release candidate and provide feedback.
 
-* **Release Deployment:** After all necessary changes and bug fixes have been made to the staging branch, and it has been deemed to be stable and fulfil its goals (QA approval, feature requirements, specific ticket resolutions etc), it is merged into main via PR. A new tag is created on main to mark the release version (e.g., v1.0.0).
+* **Release Deployment:** After all necessary changes and bug fixes have been made to the `staging` branch, and it has been deemed to be stable and fulfil its goals (QA approval, feature requirements, specific ticket resolutions etc), it is merged into `main` via PR. A new tag is created on `main` to mark the release version (e.g., v1.0.0).
 
-* **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from main to address the issue. Once the hotfix is complete, it is merged back into main and develop/staging based on circumstances at the time. A new tag is created on main to mark the updated hotfix release version.
+* **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from `main` to address the issue. Once the hotfix is complete, it is merged back into `main` and `develop`/`staging` based on circumstances at the time. A new tag is created on `main` to mark the updated hotfix release version.
+
+## Examples
+
+Below you will find some example scenarios and how we expect the process and workflow to be for these scenarios.
+
+### Working on a new feature
+
+1. Clone `develop` branch.
+2. Create a new branch for your feature (Use the naming convention for branches as above).
+3. Submit a PR to the `develop` branch once work is complete.
+
+### Making a new release version
+
+1. `staging` should always begin at the same state as `main`.
+2. Once features/bugfixes start to land in `develop`, a PR can be made from here to `staging` if this is seen as a potential Release Candidate, or if there is other value in having these builds available (such as for QA to review incoming features).
+3. If there are more features/fixes in `develop` that are needed for the release, more PR's can be made to iterate at the `staging` level.
+4. Once validated as a good Release Candidate (In terms of tested stability and accumulated feature/bug list), a PR is made to move `staging` into `main`.
+5. Once merged into `main`, a tag can be applied to mark the version, and a build can be made of the associated packages.
 
 See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time:
 <p align="center">
