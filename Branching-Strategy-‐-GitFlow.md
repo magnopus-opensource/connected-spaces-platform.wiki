@@ -1,4 +1,4 @@
-The Connected Spaces Platform team has adopted the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
+The Connected Spaces Platform team is adopting the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
 
 ## Branches
 
@@ -64,7 +64,17 @@ Below you will find some example scenarios and how we expect the process and wor
 4. Once validated as a good Release Candidate (In terms of tested stability and accumulated feature/bug list), a PR is made to move `staging` into `main`.
 5. Once merged into `main`, a tag can be applied to mark the version, and a build can be made of the associated packages.
 
-See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time:
+## GitFlow 
+
+GitFlow as a process already exists out in the wild, here are some links and information you can use to have a better understanding of where the idea came from, and how the process works.
+
+https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
+http://datasift.github.io/gitflow/IntroducingGitFlow.html
+
+https://nvie.com/posts/a-successful-git-branching-model/
+
+See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time or as our process evolves:
 <p align="center">
 <img src="https://nvie.com/img/git-model@2x.png" alt="An image of the GitFlow model" width="50%" margin="auto"/>
 </p>
