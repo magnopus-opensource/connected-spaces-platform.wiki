@@ -26,7 +26,7 @@ Windows: Docker-Desktop is known to have issues with WSL so some further steps a
 ## Build Instructions
 Build instructions for the Olympus Foundation project are below.
 First of all you'll need to run the following script:
-1. Clone the Olympus Foundation Repositiory `git clone --recurse-submodules https://github.com/magnopus/csp-foundation.git`.
+1. Clone the Olympus Foundation Repositiory `git clone --recurse-submodules https://github.com/magnopus-opensource/connected-spaces-platform.git`.
 2. Open PowerShell as Administrator and run `install_prerequisites.ps1` to install Prerequisites if you haven't already.
 > If you would like to run docker-desktop using wsl please make sure sure you follow **Running docker-desktop with WSL2** above .
 3. Open Command Line and run `generate_solution.bat` to generate the Foundation solution.
@@ -34,11 +34,11 @@ First of all you'll need to run the following script:
 4. Double click `OlympusFoundation.sln` to open up the Foundation Project in your chosen ide (For this walk through we will be using Rider).
 >  This will take some time but its loaded it should look like this:
 
-> <img src="https://github.com/magnopus-opensource/csp-foundation/assets/99482500/acbed32a-52b8-4b2c-bcaa-0bfbc63c0799" width="50%" height="50%">
+> <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/acbed32a-52b8-4b2c-bcaa-0bfbc63c0799" width="50%" height="50%">
 
 5. Select the `ReleaseDLL` option in the build configuration settings alongside `x64` click the **Green Hammer** to start the build.
-> <img src="https://github.com/magnopus-opensource/csp-foundation/assets/99482500/52b7cea8-019d-4718-ad61-bf3d5f7f7392" width="30%" height="30%">
+> <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/52b7cea8-019d-4718-ad61-bf3d5f7f7392" width="30%" height="30%">
 
 ## Where is the file output?
 
-Once Foundation has finished building you will find the DLL has been generated in `csp-foundation\Library\Binaries\Android\ReleaseDLL`.
+Once Foundation has finished building you will find the DLL has been generated in `connected-spaces-platform\Library\Binaries\Android\ReleaseDLL`.
