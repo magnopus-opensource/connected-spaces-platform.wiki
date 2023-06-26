@@ -12,7 +12,7 @@ The staging branch is used for preparing release candidates. Features and fixes 
 
 ### main
 
-The main branch is used almost exclusively for hosting release versions of the Connected Spaces Platform Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties. It is encouraged that third-party development takes place against a release version on this branch, ideally the latest available version.
+The main branch is used almost exclusively for hosting release versions of the Connected Spaces Platform Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties.
 
 ### Feature Branches
 
