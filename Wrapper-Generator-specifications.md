@@ -10,6 +10,6 @@ To achieve this, it relies on API source files including some markup/generation-
   * The only exception to this is constructors/destructors. Metadata _is_ generated for private constructors/destructors and has its `is_private` field set to `True`. This is needed as the wrappers need to know that a class shouldn't be publicly constructible or destructible.
 
 ## Wrapper-specific rules
-* [C interface](https://github.com/magnopus-opensource/csp-foundation/wiki/C-interface)
-* [C# wrapper](https://github.com/magnopus-opensource/csp-foundation/wiki/C%23-wrapper)
-* _TODO_ [TypeScript wrapper](https://github.com/magnopus-opensource/csp-foundation/wiki/TypeScript-wrapper)
+* [C interface](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/C-interface)
+* [C# wrapper](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/C%23-wrapper)
+* _TODO_ [TypeScript wrapper](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/TypeScript-wrapper)
