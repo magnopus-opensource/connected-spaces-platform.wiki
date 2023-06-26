@@ -6,9 +6,9 @@ _Tests require account credentials to be passed to them and no longer use a hard
 
 If you want to run tests locally, you will need to create a `test_account_creds.txt` file in the following locations:
 
-> csp-foundation\Tests\Binaries\x64\DebugDLL-CSharp
+> connected-spaces-platform\Tests\Binaries\x64\DebugDLL-CSharp
 
-> csp-foundation\Tests\Binaries\x64\DebugDLL
+> connected-spaces-platform\Tests\Binaries\x64\DebugDLL
 
 ## File Format
 
