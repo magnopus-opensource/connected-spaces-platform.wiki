@@ -15,7 +15,7 @@
   * [Building Foundation for IOS](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-IOS)
 
 * Automated Tests
-  * [Functional Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Functional-Test-Locations)
+  * [Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Locations)
   * [Setting Up Test Account Credentials](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Setting-Up-Test-Account-Credentials)
   * [Running Foundation for Web tests](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Running-Foundation-for-Web-tests)
 
