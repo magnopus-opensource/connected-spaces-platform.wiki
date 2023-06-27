@@ -67,14 +67,17 @@ Below are some example scenarios illustrating how the process and workflow works
 1. Clone `develop` branch.
 2. Create a new branch for your feature (Use the naming convention for branches as above).
 3. Submit a PR to the `develop` branch once work is complete.
+4. Await for PR build checks to validate the change is stable
+5. Gain approval from two members of the Connected Spaces platform team
+6. Merge to `develop`
 
 ### Making a new release version
 
 1. `staging` should always begin at the same state as `main`.
-2. Once features/bugfixes start to land in `develop`, a PR can be made from here to `staging` if this is seen as a potential Release Candidate, or if there is other value in having these builds available (such as for QA to review incoming features).
-3. If there are more features/fixes in `develop` that are needed for the release, more PR's can be made to iterate at the `staging` level.
-4. Once validated as a good Release Candidate (In terms of tested stability and accumulated feature/bug list), a PR is made to move `staging` into `main`.
-5. Once merged into `main`, a tag can be applied to mark the version, and a build can be made of the associated packages.
+2. Once changes start to land in `develop`, a PR can be made from here to `staging` if this is seen as a potential release candidate
+3. If there are more changes in `develop` that are needed for the release, more `staging` PRs can be iteratively submitted
+4. Once validated as a stable and complete release candidate, a PR is made to move `staging` into `main`.
+5. Once merged into `main`, a tag is applied to mark the version, and builds are made of the associated packages.
 
 ## GitFlow 
 
