@@ -23,7 +23,7 @@ These branches are to be made as and when they are needed, though they must foll
 If the work being done is based on a Jira ticket, you will need the ticket ID to name the branch. If there is no ticket for the work, you may put NT-0.
 
 > `Ticket-ID_Title_Example`
-> * Ticket ID - This should be a Jira ticket ID, such as TIC-267, or TC-3012. 
+> * Ticket-ID - This should be a Jira ticket ID, such as TIC-267, or TC-3012. 
 > * Title - The title should summarise the work being done in the branch, it should not be overly long or too technical, but it should give the general reader an idea of the branches purpose. Any spaces that would be in the branch title, should be replaced with underscores (_).
 
 Example branch names:
