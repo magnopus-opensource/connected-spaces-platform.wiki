@@ -16,7 +16,7 @@
 
 * Automated Tests
   * [Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Locations)
-  * [Setting Up Test Account Credentials](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Setting-Up-Test-Account-Credentials)
+  * [Test Account Credentials](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Account-Credentials)
   * [Running Foundation for Web tests](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Running-Foundation-for-Web-tests)
 
 * Debugging
