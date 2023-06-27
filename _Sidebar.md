@@ -20,7 +20,7 @@
   * [Running Foundation for Web tests](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Running-Foundation-for-Web-tests)
 
 * Debugging
-  * [Debugging Foundation for Unity in Visual Studio](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-Foundation-for-Unity-in-Visual-Studio)
+  * [Debugging Foundation for Unity](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-Foundation-for-Unity)
   * [Debugging Foundation for Web in Chrome](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-Foundation-for-Web-in-Chrome)
 
 * Installation
