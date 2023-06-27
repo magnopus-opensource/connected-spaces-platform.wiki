@@ -12,7 +12,7 @@
 * Documentation
   * [API Reference](https://builds.magnoboard.com/foundation-docs/index.html)
   * [Wrapper Generator specifications](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Wrapper-Generator-specifications)
-  * [Branching Strategy - Gitflow](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Branching-Strategy-%E2%80%90-GitFlow)
+  * [Branching Strategy - GitFlow](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Branching-Strategy-%E2%80%90-GitFlow)
 
 * Testing
   * [Functional Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Functional-Test-Locations)
