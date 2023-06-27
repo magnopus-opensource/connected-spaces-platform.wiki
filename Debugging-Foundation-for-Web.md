@@ -19,8 +19,6 @@ This guide explains how to debug Foundation for Web using Google Chrome.
 12. You can now set any breakpoints you want and inspect call stack and variable values on the right.
 
 ## Tips
-* When you're working with a locally built web client and you would want to pull a fresh FDN package, this command needs to be ran
+When you're working with a locally built web client and you would want to pull a fresh FDN package, this command needs to be ran. You'll need to replace the `1.2.3` with the version number you want to be pulled.
 
 `yarn remove @magnopus-opensource/connected-spaces-platform.web && yarn add @magnopus-opensource/connected-spaces-platform.web@1.2.3`
-
-**Note**: You'll need to replace the `1.2.3` with the version number you want to be pulled.
