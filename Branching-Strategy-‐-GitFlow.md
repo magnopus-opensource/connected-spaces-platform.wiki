@@ -38,7 +38,7 @@ The workflow provides a structured approach to managing the development process.
 
 Here is a high-level overview of how a change moves from development through to release.
 
-###Development
+### Development
 
 Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge the branch.
 
