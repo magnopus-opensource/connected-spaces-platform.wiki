@@ -1,5 +1,3 @@
-_TODO: Add intro section. The goal of the intro should be to help the reader understand if this is the right page for what they're seeking. So for this, we should be talking about what the C wrapper is, how it is created and maintained, and how it relates to other parts of the wrapper generator pipeline._
-
 ***
 Table of Contents
 - [General rules](#general-rules)
