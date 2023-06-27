@@ -24,4 +24,4 @@
   * [Debugging CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-CSP-for-Web)
 
 * Installation
-  * [Using Foundation for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Using-Foundation-for-Web)
+  * [Using CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Using-CSP-for-Web)
