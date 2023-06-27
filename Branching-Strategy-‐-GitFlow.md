@@ -38,7 +38,9 @@ The workflow provides a structured approach to managing the development process.
 
 Here is a high-level overview of how a change moves from development through to release.
 
-* **Development** Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge the branch.
+###Development
+
+Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge the branch.
 
 * **Release Preparation** When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by pushing the `develop` branch up to `staging`. Further changes can be pushed from `develop` via PR to `staging` to iterate on the release candidate.
 
@@ -50,7 +52,7 @@ Here is a high-level overview of how a change moves from development through to 
 
 ## Examples
 
-Below you will find some example scenarios and how we expect the process and workflow to be for these scenarios.
+Below are some example scenarios illustrating how the process and workflow works in practice.
 
 ### Working on a new feature
 
