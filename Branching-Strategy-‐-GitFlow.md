@@ -1,4 +1,4 @@
-The Connected Spaces Platform team uses a branching strategy inspired by the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
+The Connected Spaces Platform team uses a branching strategy inspired by the [GitFlow](#gitflow) branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
 
 ## Branches
 
