@@ -87,7 +87,7 @@ GitFlow is a well established workflow with Git. Here are some links and informa
 * http://datasift.github.io/gitflow/IntroducingGitFlow.html
 * https://nvie.com/posts/a-successful-git-branching-model/
 
-See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time or as our process evolves:
+Below is a visual representation of the GitFlow strategy, though note that since we take the workflow as inspiration rather than dogma, our branch names differ and some of the use cases depicted may be handled differently.
 <p align="center">
 <img src="https://nvie.com/img/git-model@2x.png" alt="An image of the GitFlow model" width="50%" margin="auto"/>
 </p>
