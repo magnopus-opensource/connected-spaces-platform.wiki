@@ -18,7 +18,7 @@ The source makes use of Macros to add additional functionality to the public int
   ```
 
 * Entire files can also be ignored by placing `CSP_NO_EXPORT` at the top of the file after the header includes.
-* Blocks of code that should be ignored by the wrapper generator (in the case of syntax not being supported yet) should be surrounded by `CSP_START_IGNORE` and `CSP_END_IGNORE`
+* Blocks of code that should be ignored by the wrapper generator (in the case of syntax not being supported yet) should be surrounded by `CSP_START_IGNORE` and `CSP_END_IGNORE`.
 
   ```c++
   class CSP_API MyClass
@@ -61,7 +61,7 @@ The source makes use of Macros to add additional functionality to the public int
     CSP_API CSP_EVENT void SetDisconnectCallback(DisconnectCallback Callback);
   ```
 
-* Classes that are meant to be used as interfaces should be marked with `CSP_INTERFACE`
+* Classes that are meant to be used as interfaces should be marked with `CSP_INTERFACE`.
 
   ```c++
   class CSP_API CSP_INTERFACE IMyInterfaceClass 
