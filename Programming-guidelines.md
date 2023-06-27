@@ -1,7 +1,9 @@
-## Code style
+## General Standards
 We closely follow coding standards outlined in the [Epic C++ Coding Standard](https://docs.unrealengine.com/5.2/en-US/epic-cplusplus-coding-standard-for-unreal-engine/).
 
 All variable, field, parameter, class, and function names should be UpperCamelCase. We include a .clang-format file to help with code formatting which is run on a pre-commit hook.
+
+## API Markup Standards
 
 The source makes use of Macros to add additional functionality to the public interface when it is processed by the wrapper generator. Because of this, it's important to understand the correct usage of these Macros so that the library works correctly when being used with other languages.
 
