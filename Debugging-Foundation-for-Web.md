@@ -1,3 +1,5 @@
+This guide explains how to debug Foundation for Web using Google Chrome.
+
 ## Steps
 1. Install the [C/C++ DevTools Support (DWARF)](https://chrome.google.com/webstore/detail/cc%20%20-devtools-support-dwa/pdcpmagijalfljmkmjngeonclgbbannb) Chrome extension.
 2. Enable DWARF support for WASM debugging.
