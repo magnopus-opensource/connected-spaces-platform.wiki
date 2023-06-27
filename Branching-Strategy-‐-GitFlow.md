@@ -1,30 +1,32 @@
-The Connected Spaces Platform team is adopting the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
+The Connected Spaces Platform team uses a branching strategy inspired by the GitFlow branching methodology to streamline the development process and ensure a structured workflow. This document outlines the branching strategy as defined by the team.
 
 ## Branches
 
-### develop
+### [develop](https://github.com/magnopus-opensource/connected-spaces-platform/tree/develop)
 
 The develop branch serves as the main branch for ongoing development. It is locked to direct commits, and all new features and fixes will land in this branch after undergoing the Pull Request (PR) approval process.
 
-### staging
+### [staging](https://github.com/magnopus-opensource/connected-spaces-platform/tree/staging)
 
 The staging branch is used for preparing release candidates. Features and fixes from the develop branch are cherry-picked and merged into the staging branch using the standard PR approval process. The staging branch can also serve as a testing platform for Quality Assurance (QA) purposes. Additionally, client teams can build new features against the proposed upcoming release code in this branch.
 
-### main
+### [main](https://github.com/magnopus-opensource/connected-spaces-platform/tree/main)
 
 The main branch is used almost exclusively for hosting release versions of the Connected Spaces Platform Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties.
 
-### Feature Branches
+### Development Branches
 
-Despite the name, these could be for bugs, documentation changes, test changes, or any change needed to the codebase. But they all follow the same conventions and standards.
+Akin to _Feature Branches_ in strict GitFlow, these cover any change needed to the codebase. They they all follow the same conventions and standards.
+
 These branches are to be made as and when they are needed, though they must follow specific naming patterns.
-If the work being done is based on a Jira ticket, you will need the ticket ID to name the branch.
 
-Ticket-ID_Title_Example
+If the work being done is based on a Jira ticket, you will need the ticket ID to name the branch. If there is no ticket for the work, you may put NT-0.
 
-* Ticket ID - This should be a Jira ticket ID, such as TIC-267, or TC-3012. If there is no ticket for the work, you may put NT-0.
+> `Ticket-ID_Title_Example`
 
-* Title - The title should summarise the work being done in the branch, it should not be overly long or too technical, but it should give the general reader an idea of the branches purpose. Any spaces that would be in the branch title, should be replaced with underscores (_).
+> * Ticket ID - This should be a Jira ticket ID, such as TIC-267, or TC-3012. 
+
+> * Title - The title should summarise the work being done in the branch, it should not be overly long or too technical, but it should give the general reader an idea of the branches purpose. Any spaces that would be in the branch title, should be replaced with underscores (_).
 
 Example branch names:
 
