@@ -17,7 +17,7 @@
 * Automated Tests
   * [Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Locations)
   * [Test Account Credentials](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Account-Credentials)
-  * [Running Foundation for Web tests](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Running-Foundation-for-Web-tests)
+  * [Running CSP for Web tests](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Running-CSP-for-Web-tests)
 
 * Debugging
   * [Debugging CSP for Unity](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-CSP-for-Unity)
