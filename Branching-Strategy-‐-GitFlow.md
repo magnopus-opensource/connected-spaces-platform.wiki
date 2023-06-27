@@ -74,20 +74,18 @@ Below are some example scenarios illustrating how the process and workflow works
 ### Making a new release version
 
 1. `staging` should always begin at the same state as `main`.
-2. Once changes start to land in `develop`, a PR can be made from here to `staging` if this is seen as a potential release candidate
+2. Once changes start to land in `develop`, a PR can be made to merge to `staging` if this is seen as a release candidate
 3. If there are more changes in `develop` that are needed for the release, more `staging` PRs can be iteratively submitted
 4. Once validated as a stable and complete release candidate, a PR is made to move `staging` into `main`.
 5. Once merged into `main`, a tag is applied to mark the version, and builds are made of the associated packages.
 
 ## GitFlow 
 
-GitFlow as a process already exists out in the wild, here are some links and information you can use to have a better understanding of where the idea came from, and how the process works.
+GitFlow is a well established workflow with Git. Here are some links and information you can use to have a better understanding of where the idea came from, and how the process works.
 
-https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-
-http://datasift.github.io/gitflow/IntroducingGitFlow.html
-
-https://nvie.com/posts/a-successful-git-branching-model/
+* https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+* http://datasift.github.io/gitflow/IntroducingGitFlow.html
+* https://nvie.com/posts/a-successful-git-branching-model/
 
 See below, a visual representation of the GitFlow strategy, though note that our branch names differ and some of the use cases depicted may be handled differently based on circumstances at the time or as our process evolves:
 <p align="center">
