@@ -28,9 +28,9 @@ If the work being done is based on a Jira ticket, you will need the ticket ID to
 
 Example branch names:
 
-* NT-0_hotfixing_token_refresh_expiry_failure
-* TIC-456_Adding_Geolocation_System
-* TIC-5398_Creating_new_doxygen_pages
+* `NT-0_hotfixing_token_refresh_expiry_failure`
+* `TIC-456_Adding_Geolocation_System`
+* `TIC-5398_Creating_new_doxygen_pages`
 
 ## Branching Workflow
 
