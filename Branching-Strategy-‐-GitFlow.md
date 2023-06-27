@@ -38,16 +38,15 @@ The workflow provides a structured approach to managing the development process.
 
 Here is a high-level overview of how a change moves from development through to release.
 
-* **Development:** Developers create feature branches off the `develop` branch for implementing new features.
-> Once the feature is complete, they initiate a PR to merge the feature branch back into `develop`.
+* **Development** Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge the branch.
 
-* **Release Preparation:** When the `develop` branch reaches a stable state with the desired set of features and fixes, a release is prepared by pushing the `develop` branch up to `staging`. Any further features or bugfixes can be pushed from `develop` via PR to `staging` to iterate on the release candidate.
+* **Release Preparation** When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by pushing the `develop` branch up to `staging`. Further changes can be pushed from `develop` via PR to `staging` to iterate on the release candidate.
 
-* **Testing and QA:** The `staging` branch is used as a testing platform for QA purposes. QA team members can validate the release candidate and provide feedback.
+* **Testing** The `staging` branch is used as a testing platform. Users can validate the release candidate and provide feedback.
 
-* **Release Deployment:** After all necessary changes and bug fixes have been made to the `staging` branch, and it has been deemed to be stable and fulfil its goals (QA approval, feature requirements, specific ticket resolutions etc), it is merged into `main` via PR. A new tag is created on `main` to mark the release version (e.g., v1.0.0).
+* **Release Deployment** Once the `staging` branch, has been deemed to be stable and fulfil its goals (stability, feature requirements, etc) it is merged into `main` via PR. A new tag is created on `main` to mark the release version, a new GitHub release is generated, and new `npm` packages are produced.
 
-* **Maintenance and Hotfixes:** If any critical issues arise in a release version, a hotfix branch is created from `main` to address the issue. Once the hotfix is complete, it is merged back into `main` and `develop`/`staging` based on circumstances at the time. A new tag is created on `main` to mark the updated hotfix release version.
+* **Maintenance and Hotfixes** If any critical issues arise in a release version, a hotfix branch is created from `main` to address the issue. Once the hotfix is complete, it is merged back into `main` and `develop`/`staging` based on circumstances at the time. A new tag is created on `main` to mark the updated hotfix release version.
 
 ## Examples
 
