@@ -1,10 +1,11 @@
 * [Home](https://github.com/magnopus-opensource/connected-spaces-platform/wiki)
 
 * Documentation
-  * [Branching Strategy - GitFlow](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Branching-Strategy-%E2%80%90-GitFlow)
   * [Programming guidelines](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Programming-guidelines)
-  * [Wrapper Generator specifications](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Wrapper-Generator-specifications)
   * [API Reference](https://builds.magnoboard.com/foundation-docs/index.html)
+  * [Branching Strategy - GitFlow](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Branching-Strategy-%E2%80%90-GitFlow)
+  * [Wrapper Generator specifications](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Wrapper-Generator-specifications)
+  * [External Tools](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/External-Tools)
 
 * Building
   * [Building CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-Web)
