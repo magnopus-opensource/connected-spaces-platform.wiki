@@ -1,4 +1,4 @@
-> :warning: _This tutorial is for debugging the native Foundation DLL. If you are trying to debug the Foundation C# wrapper code, you can do this directly from your Unity project's generated Visual Studio project._
+> :warning: _This tutorial is for debugging the native Foundation DLL. If you are trying to debug the # wrapper code, you can do this directly from your Unity project's generated Visual Studio project._
 
 <br>
 
@@ -19,5 +19,5 @@ This guide assumes the developer is working on a Windows PC using Visual Studio.
 8. Hit Play in Unity to start the session.
 9. In Visual Studio, press `Ctrl + Alt + P` to show the `Attach to Process` window and attach to `Unity.exe`.
 10. Set a breakpoint in some code you'd like to inspect in Visual Studio, then run your tests/press play in Unity.
-11. Your breakpoint within Foundation will now be hit when the corresponding line of code is executed.
+11. Your breakpoint within the library will now be hit when the corresponding line of code is executed.
 
