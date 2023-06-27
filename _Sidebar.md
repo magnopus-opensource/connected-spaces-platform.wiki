@@ -7,12 +7,12 @@
   * [API Reference](https://builds.magnoboard.com/foundation-docs/index.html)
 
 * Building
-  * [Building Foundation for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-Web)
-  * [Building Foundation for C++](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-CPP)
-  * [Building Foundation for CSharp](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-CSharp)
-  * [Building Foundation for Android](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-Android)
-  * [Building Foundation for MacOS](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-MacOS)
-  * [Building Foundation for IOS](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-IOS)
+  * [Building CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-Web)
+  * [Building CSP for C++](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-CPP)
+  * [Building CSP for CSharp](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-CSharp)
+  * [Building CSP for Android](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-Android)
+  * [Building CSP for MacOS](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-MacOS)
+  * [Building CSP for IOS](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-IOS)
 
 * Automated Tests
   * [Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Locations)
