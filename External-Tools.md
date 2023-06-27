@@ -1,8 +1,10 @@
 ### Clang Format
 The formatter used in the project is Clang Format, the configuration file is contained at the root of the repository, ".clang-format".
 Clang is clever in the way that it searches for the format file upto the root of the project and applies it throughout, meaning it is simple to configure once and just run the tool.
+
 There is a Visual Studio Extension available at: https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.ClangFormat&ssr=false#overview
 To run on the whole project, there is a python script, located at: "Tools/Formatter/RunFormatter.py", simply run this from anywhere and it will apply to the whole project.
+
 To create a runnable external tool, simply go to Tools -> External Tools... -> Add:
  - Title: Clang-Format File
  - Command: C:\Program Files\LLVM\bin\clang-format.exe
