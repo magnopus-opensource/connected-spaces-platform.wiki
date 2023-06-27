@@ -1,5 +1,3 @@
-_TODO: Add intro section explaining what the C# wrapper is, how it is generated and maintained, briefly how it relates to other parts of the wrapper pipeline. Remember the goal is to help the reader understand if they've found the right page, given their goal to find a particular piece of information._
-
 ***
 Table of Contents
 - [General rules](#general-rules)
