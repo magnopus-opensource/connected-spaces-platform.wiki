@@ -4,7 +4,7 @@
 
 This guide assumes the developer is working on a Windows PC using Visual Studio.
 
-1. If you haven't already done so already, read [Getting started](https://github.com/magnopus-opensource/csp-foundation/wiki/Getting-started) to get Foundation source cloned and ready to debug.
+1. If you haven't already done so already, please follow the [C# Buiild instructions](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-CSharp) to generate a locally debuggable version of the library.
 2. Navigate to your local Foundation repository.
 3. Fetch the latest tags.
     - `git fetch --all`
