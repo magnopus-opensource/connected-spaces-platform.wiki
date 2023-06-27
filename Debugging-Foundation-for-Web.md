@@ -21,6 +21,6 @@ This guide explains how to debug Foundation for Web using Google Chrome.
 ## Tips
 * When you're working with a locally built web client and you would want to pull a fresh FDN package, this command needs to be ran
 
-`yarn remove @magnopus/com.magnopus.olympus.foundation.web && yarn add @magnopus/com.magnopus.olympus.foundation.web@3.1.XXX`
+`yarn remove @magnopus-opensource/connected-spaces-platform.web && yarn add @magnopus-opensource/connected-spaces-platform.web@1.2.3`
 
-**Note**: You'll need to replace the XXX above with the version number you want to be pulled.
+**Note**: You'll need to replace the `1.2.3` with the version number you want to be pulled.
