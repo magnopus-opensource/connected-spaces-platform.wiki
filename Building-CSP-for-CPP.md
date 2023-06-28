@@ -24,9 +24,9 @@ Windows: Docker-Desktop is known to have issues with WSL so some further steps a
 ***
 
 ## Build Instructions
-Build instructions for the Olympus Foundation project are below.
+Build instructions for the Connected Spaces Platform project are below.
 First of all you'll need to run the following script:
-1. Clone the Olympus Foundation Repositiory `git clone --recurse-submodules https://github.com/magnopus-opensource/connected-spaces-platform.git`.
+1. Clone the Connected Spaces Platform Repositiory `git clone --recurse-submodules https://github.com/magnopus-opensource/connected-spaces-platform.git`.
 2. Open PowerShell as Administrator and run `install_prerequisites.ps1` to install Prerequisites if you haven't already.
 > If you would like to run docker-desktop using wsl please make sure sure you follow **Running docker-desktop with WSL2** above .
 3. Open Command Line and run `generate_solution.bat` to generate the Foundation solution.
