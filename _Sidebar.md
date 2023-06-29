@@ -16,6 +16,7 @@
   * [Building CSP for IOS](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-IOS)
 
 * Automated Tests
+  * [Testing Best Practices] (https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Testing-best-practices)
   * [Test Locations](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Locations)
   * [Test Account Credentials](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Test-Account-Credentials)
   * [Running CSP for Web tests](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Running-CSP-for-Web-tests)
