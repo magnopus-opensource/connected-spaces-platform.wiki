@@ -42,7 +42,7 @@ There are some kinds of messages provided out of the box for you, and you can wr
 
 ```js
 // toggle between two scales on click
-globalThis.onClick = (id, cid) => {
+globalThis.onClick = (_evtName, params) => {
   ThisEntity.scale = ThisEntity.scale.map(v => v * (v >= 1 ? 0.5 : 2));
 }
 
