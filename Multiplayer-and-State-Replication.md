@@ -1,4 +1,4 @@
-The following documentation describes the method of replication in the operations that a data change to an entity will undergo to be replicated.
+The following documentation describes the method of replication in the order of the operations that a data change to an entity will undergo to be replicated.
 
 We use an entity-component model to describe state within a space, which maps to the concept of objects and components used by SignalR, the library which is used internally to communicate with cloud-hosted services.
 
