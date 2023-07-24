@@ -7,7 +7,7 @@ C++ and C#
 > connected-spaces-platform\Tests\Binaries\x64\DebugDLL
 
 WASM
- > C:\p4\repos\csp-foundation\Tests\Web\html\assets
+ > connected-spaces-platform\Tests\Web\html\assets
 ## File Format
 
 `test_account_creds.txt` should contain the following information:
