@@ -25,7 +25,6 @@ When a process P recovers from failure, or the failure detector indicates that t
 > 1. If P receives a Coordinator message, it treats the sender as the coordinator.
 
 ## Leader Heartbeat
-Leader Heartbeat
 The purpose of the leader heartbeat is to allow the leader election system to respond to a connection error with the current leader. Without the heartbeat, if the leader’s connection drops, then all leader functionality (e.g. running scripts) will stop until the server notices that the leader is no longer there, which could currently take up to several minutes.
 
 When a client becomes a leader it will start sending periodic heartbeat messages to all other clients. The heartbeat period is configurable, but defaults to every 5 seconds.
