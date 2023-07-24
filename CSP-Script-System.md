@@ -88,7 +88,7 @@ Scripts can import and reference other scripts as Modules using the import keywo
 # Leader Election
 For coherence purposes, it is important that scripts are ticked by one and only one client application at any given time. The leader election system provides a method for CSP-based clients to agree on a single client to handle the execution of scripts.
 
-The current system is based on the [Bully Algorithm](https://en.wikipedia.org/wiki/Bully_algorithm#Algotithm)), using the `ClientId` to determine the Leader.
+The current system is based on the [Bully Algorithm](https://en.wikipedia.org/wiki/Bully_algorithm#Algotithm), using the `ClientId` to determine the Leader.
 
 ## Process Summary
 The algorithm uses the following message types:
