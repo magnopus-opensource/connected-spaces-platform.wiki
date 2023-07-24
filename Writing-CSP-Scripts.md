@@ -4,7 +4,7 @@ A script component is your gateway to adding interactivity to a space. A script 
 
 # The Basics
 
-here are certain globals that are accessible to any script, at any point in the script’s lifetime.
+There are certain globals that are accessible to any script, at any point in the script’s lifetime.
 
 `OKO.Log` allows you to print messages to the developer console (very useful for debugging scripts).
 
