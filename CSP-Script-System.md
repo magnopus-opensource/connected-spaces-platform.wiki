@@ -52,6 +52,34 @@ void MyUnrealCSPComponent::UnregisterActionHandler()
 }
 ```
 
+# Messages
+Script messages are synonymous with events within the CSP scripting runtime environment. Any object with access to the Script Component of a specific SpaceEntity can post messages to it. The Script Component can then define how it responds to that message.
+
+## Sending Messages between Entity Scripts
+Using the script system, entities can send messages to other entities running scripts. Scripts can post messages to one another using the ‘PostMessage’ function.
+
+So when one entity posts a `HeyThere` message...
+
+```
+PostAMessage()
+{
+    var spaceEntity = TheEntitySystem.getEntityByName("OLY-SPACEENTITY-2115");
+    spaceEntity.postMessage("HeyThere", "MyParameters");
+}
+
+```
+
+The other entity can respond to it.
+
+```
+SomebodySaidHey(Params)
+{
+    // respond to the message
+}
+
+ThisEntity.subscribeToMessage("HeyThere", "SomebodySaidHey");
+```
+
 # Referencing other scripts as Modules
 Scripts can import and reference other scripts as Modules using the import keyword with the name of the entity to import the script from.
 
