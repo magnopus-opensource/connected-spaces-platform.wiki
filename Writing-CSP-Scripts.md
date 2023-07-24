@@ -25,7 +25,7 @@ Responsible for retrieving sets of entities, either space objects, or other user
 `getEntityByID()` gets an entity by its id.
 
 ## Entity
-An entity defines one particular collection of components in the space, along with some basic other attributes, such as its world transform and who owns it.
+An entity defines one particular collection of components in the space, along with some other basic attributes, such as its world transform and who owns it.
 
 `position`, `rotation` and `scale` are the properties defining the world-space transform of the entity. These can be read from and written to in script.
 
