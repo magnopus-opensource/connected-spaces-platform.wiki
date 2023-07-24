@@ -1,4 +1,4 @@
-The entity-component-based nature of the CSP multiplayer architecture comprises individual components, such as Images, Videos and Buttons, which can be combined together in any combination to create unique pieces of content.
+The entity-component-based nature of the CSP multiplayer architecture comprises individual components, such as Images, Videos and Buttons, which can be combined together to create unique pieces of content.
 
 The Connected Spaces Platform's [Script Component](https://github.com/magnopus-opensource/connected-spaces-platform/blob/develop/Library/include/CSP/Multiplayer/Components/ScriptSpaceComponent.h) and [Script System](https://github.com/magnopus-opensource/connected-spaces-platform/blob/develop/Library/include/CSP/Systems/Script/ScriptSystem.h) is what enables content creators to author complex and engaging interactions with this content, via CSP client applications.
 
