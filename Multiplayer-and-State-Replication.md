@@ -3,7 +3,7 @@ The following documentation describes the method of replication in the order of 
 We use an entity-component model to describe state within a space, which maps to the concept of objects and components used by SignalR, the library which is used internally to communicate with cloud-hosted services.
 
 # Setting Data
-A client will access the `SpaceEntity`, and the Component of the SpaceEntity they wish to set a value on. This Component will contain setters for the data the client wishes to set.
+A client will access the `SpaceEntity`, and the component of the Space Entity they wish to set a value on. This Component will contain setters for the data the client wishes to set.
 
 As an example, we will use `StaticModelSpaceComponent` to demonstrate, but this would be the same process for any component. Let’s say we wish to set the ModelAssetId of this component and replicate it to other clients. We would use something like the following...
 
