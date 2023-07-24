@@ -9,7 +9,7 @@ The Script Component can be added to all Entities, including Avatars. Like the o
 
 The JavaScript code is compiled to bytecode and interpreted by [QuickJS Javascript Engine](https://bellard.org/quickjs/), which supports the ES2020 standard and features.
 
-To access the script on a Foundation Entity we use the following:
+To access the script on a CSP Entity we use the following:
 
 `EntityScript* Script = Entity->GetScript();`
 
