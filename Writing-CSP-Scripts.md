@@ -42,7 +42,7 @@ There are some kinds of messages provided out of the box for you, and you can wr
 
 ```js
 // toggle between two scales on click
-globalThis.onClick = (_evtName, params) => {
+globalThis.onClick = (eventName, params) => {
   ThisEntity.scale = ThisEntity.scale.map(v => v * (v >= 1 ? 0.5 : 2));
 }
 
@@ -55,11 +55,12 @@ ThisEntity.subscribeToMessage("entityClick", "onClick");
 var time = 0.0;
 var rate = 0.1;
   
-globalThis.onTick = () => {
+globalThis.onTick = (eventName, params) => {
+  const deltaTime = JSON.parse(dtString).deltaTimeMS;
   var model = ThisEntity.getAnimatedModelComponents()[0];
   model.position = [0, Math.sin(time) * 0.5 + 1, 0];
     
-  time += rate;
+  time += deltaTime * rate;
 }
 
 ThisEntity.subscribeToMessage("entityTick", "onTick");
