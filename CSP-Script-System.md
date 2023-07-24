@@ -19,7 +19,7 @@ There are several useful things you can do with `EntityScript`, including updati
 Scripts can invoke events, known as actions, to which client applications can respond directly to. At the client level, each component is responsible for defining and managing its own component actions using the `RegisterActionHandler` and `UnregisterActionHandler` functions on [ComponentBase](https://github.com/magnopus-opensource/connected-spaces-platform/blob/develop/Library/include/CSP/Multiplayer/ComponentBase.h).
 
 So if a script invoked an action like this...
-```
+```js
 processButtonClick()
 {
     invokeAction('PlayVideo')
@@ -60,7 +60,7 @@ Using the script system, entities can send messages to other entities running sc
 
 So when one entity posts a `HeyThere` message...
 
-```
+```js
 PostAMessage()
 {
     var spaceEntity = TheEntitySystem.getEntityByName("OLY-SPACEENTITY-2115");
@@ -71,7 +71,7 @@ PostAMessage()
 
 The other entity can respond to it.
 
-```
+```js
 SomebodySaidHey(Params)
 {
     // respond to the message
