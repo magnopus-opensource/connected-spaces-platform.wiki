@@ -27,5 +27,5 @@
   * [Debugging CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-CSP-for-Web)
   * [Performance Profiling](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Performance-Profiling)
 
-* Installation
+* Using
   * [Using CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Using-CSP-for-Web)
