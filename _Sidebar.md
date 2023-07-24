@@ -26,6 +26,7 @@
 * Debugging
   * [Debugging CSP for Unity](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-CSP-for-Unity)
   * [Debugging CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Debugging-CSP-for-Web)
+  * [Multiplayer Testing Framework](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Multiplayer-Testing-Framework)
   * [Performance Profiling](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Performance-Profiling)
 
 * Using
