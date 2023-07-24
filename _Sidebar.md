@@ -29,3 +29,4 @@
 
 * Using
   * [Using CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Using-CSP-for-Web)
+  * [Writing CSP Scripts](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Writing-CSP-Scripts)
