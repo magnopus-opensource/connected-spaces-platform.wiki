@@ -35,17 +35,14 @@ An entity defines one particular collection of components in the space, along wi
 
 `postMessage('message')` invokes a named message, which will be transmitted to all entities in the space.
 
-
-
-
 ### Built-in Entity Messages
 There are some kinds of messages provided out of the box for you, and you can write scripts to respond to them via `entity.subscribeToMessage()`.
 
-`entityClick` is invoked when an entity's component has been clicked, the params object contains a id (entity id) and cid (component id).
+`entityClick` is invoked when an entity's component has been clicked, the params object contains an id (entity id) and cid (component id).
 
 ```js
 // toggle between two scales on click
-globalThis.onClick = () => {
+globalThis.onClick = (id, cid) => {
   ThisEntity.scale = ThisEntity.scale.map(v => v * (v >= 1 ? 0.5 : 2));
 }
 
