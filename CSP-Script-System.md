@@ -5,7 +5,7 @@ The Connected Spaces Platform's [Script Component](https://github.com/magnopus-o
 The Script Component is the glue that holds these components together. Using the Script Component, creators can define the causal relationships between different components and triggering events.
 
 # EntityScript
-The Script Component can be added to all Entities, including Avatars. Like the other components, it has replicated properties accessible from the Clients via getters and setters. The Script Component's associated JavaScript code is stored as a replicated string property.
+The Script Component can be added to all Entities, including Avatars. Like the other components, it has replicated properties accessible from CSP clients via getters and setters. The Script Component's associated JavaScript code is stored as a replicated string property.
 
 The JavaScript code is compiled to bytecode and interpreted by [QuickJS Javascript Engine](https://bellard.org/quickjs/), which supports the ES2020 standard and features.
 
