@@ -12,4 +12,4 @@ To achieve this, it relies on API source files including some markup/generation-
 ## Wrapper-specific rules
 * [C interface](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/C-interface)
 * [C# wrapper](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/C%23-wrapper)
-* _TODO_ [TypeScript wrapper](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/TypeScript-wrapper)
+* [TypeScript wrapper](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/TypeScript-wrapper)
