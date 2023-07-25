@@ -41,7 +41,8 @@ Table of Contents
   // TypeScript
   function getPrimitiveByValue(): number {
     // `Module.ccall()` is an Emscripten function that manages calling in to the C API.
-    // It takes a function name, the return type as a string, an array of parameter types as strings, and an array of arguments.
+    // It takes a function name, the return type as a string, an array of parameter types as strings,
+    // and an array of arguments.
     return Module.ccall("csp_GetPrimitiveByValue", "number", [], []);
   }
   ```
@@ -100,7 +101,8 @@ let _fixedValue = _unfixedValue < 0 ? _unfixedValue + 2 ** 32 : _unfixedValue;
     var _ret = Module._malloc(8);
     Module.ccall("csp_Global_GetClassByReference_MyClassP", "void", [], [_ret]);
 
-    // `getNativePointer` in our wrapper returns a NativePointer struct instance from a raw pointer by reading values from the address.
+    // `getNativePointer` in our wrapper returns a NativePointer struct instance from a raw pointer
+    // by reading values from the address.
     var _nPtr = new MyClass(getNativePointer(_ret));
 
     // Care should be taken to ensure that the allocated space is always freed!
