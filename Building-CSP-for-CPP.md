@@ -34,10 +34,10 @@ First of all you'll need to run the following script:
 4. Double click `OlympusFoundation.sln` to open up the Foundation Project in your chosen IDE (For this walk through we will be using Rider).
 >  This will take some time but its loaded it should look like this:
 
-> <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/9ed0132e-6b7d-416d-8d97-3f7ae6358527" width="50%" height="50%">
+> <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/6f0a48cb-29eb-479c-84b2-dc694915e993" width="50%" height="50%">
 
 5. Select the `ReleaseDLL` option in the build configuration settings alongside `x64` click the **Green Hammer** to start the build.
-> <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/c706f0e0-2d73-4f0c-8aa8-8eb75f5340f5" width="30%" height="30%">
+> <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/22b799ce-1162-4a75-bd9e-475573345c90" width="30%" height="30%">
 
 ## Where is the file output?
 
