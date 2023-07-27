@@ -22,4 +22,3 @@ WASM
 ## Test Account Requirements
 
 * The main and alt test accounts must be different accounts. (Ensuring that both are registered and authenticated by the email you are sent post-account-creation. This applies to alias accounts also.)
-* The main account must have at least the `internal-service` user role in order for all tests to pass.
