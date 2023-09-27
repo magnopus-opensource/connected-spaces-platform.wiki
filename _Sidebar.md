@@ -31,4 +31,5 @@
 
 * Using
   * [Using CSP for Web](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Using-CSP-for-Web)
+  * [Using CSP for Unity](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Using-CSP-For-Unity)
   * [Writing CSP Scripts](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Writing-CSP-Scripts)
