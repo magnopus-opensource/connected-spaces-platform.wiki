@@ -1,6 +1,6 @@
 Here, we cover the basics required to install the CSP package in your own Unity project. CSP packages are hosted on [npmjs](https://www.npmjs.com/package/connected-spaces-platform.unity.core) and this page will show you how to reference those packages from the Unity Package Manager.
 
-# Package Installation Steps
+## Package Installation Steps
 
 1. Navigate to your project's `Project Settings`.
 2. Select the `Package Manager` option.
