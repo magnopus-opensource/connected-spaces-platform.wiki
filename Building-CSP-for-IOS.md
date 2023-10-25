@@ -1,4 +1,4 @@
-This page details how to Build foundation locally and build the IOS DLLs.
+This page details how to Build foundation locally and build the IOS DLLs on OSX.
 
 ## Prerequisites 
 
