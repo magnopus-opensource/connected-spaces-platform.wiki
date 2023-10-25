@@ -3,16 +3,18 @@ This page details how to Build foundation locally and build the IOS DLLs.
 ## Prerequisites 
 
 Please install the following packages:
- - git
- - vscode
- - python3
- - llvm
- - docker-desktop
- - cmake
- - xcode - version 14.2
- - chevron (Python3)
- - jinja2 (Python3)
- - gitpython (Python3)
+
+* Install [HomeBrew](https://docs.brew.sh/Installation)
+* xcode (install through App Store)
+ - `brew install git`
+ - `brew install vscode`
+ - `brew install python3`
+ - `brew install llvm`
+ - `brew install docker-desktop`
+ - `brew install cmake`
+ - `pip3 install chevron`
+ - `pip3 install jinja2`
+ - `pip3 install gitpython`
 
 ***
 
