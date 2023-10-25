@@ -10,7 +10,9 @@ Please install the following packages:
  - docker-desktop
  - cmake
  - xcode - version 14.2
- - chevron
+ - chevron (Python3)
+ - jinja2 (Python3)
+ - gitpython (Python3)
 
 ***
 
