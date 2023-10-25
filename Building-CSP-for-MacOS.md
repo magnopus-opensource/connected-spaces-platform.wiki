@@ -1,4 +1,4 @@
-This page details how to Build foundation locally and build the MacOS DLLs.
+This page details how to Build foundation locally and build the MacOS DLLs on OSX.
 
 ## Prerequisites 
 
