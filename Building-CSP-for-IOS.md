@@ -22,7 +22,7 @@ First of all you'll need to run the following script:
  > If you get an error with premake not found, this is the first module built so you'll need to checkout the submodules with `git submodule update --init --recursive`.
 4. Open up Terminal in the Foundation Root Folder and run :
 
-`xcodebuild -configuration ReleaseDLL -project Library/OlympusFoundation_ios.xcodeproj`
+`xcodebuild -configuration ReleaseDLL -project Library/ConnectedSpacesPlatform_ios.xcodeproj`
 
 ### Note
 
@@ -31,4 +31,12 @@ To Build Debug DLLs replace `ReleaseDLL` with `DebugDLL` and likewise with the d
 
 ## Where is the file output?
 
-Once Foundation has finished building you will find the DLL has been generated in `connected-spaces-platform\Library\Binaries\macosx\ReleaseDLL`.
+Once Foundation has finished building you will find the DLL has been generated in `connected-spaces-platform\Library\Binaries\ios\ReleaseDLL`.
+
+## How to import to unity
+
+1. Open your unity project and click Assets in the top menu bar
+
+2. Click `Import New Asset` and select the `libConnectedSpacesPlatform.a`
+
+3. Double click inside Assets and the `libConnectedSpacesPlatform.a` will unzip
