@@ -7,7 +7,7 @@ Please install the following packages:
 * Install [HomeBrew](https://docs.brew.sh/Installation)
 * xcode (install through App Store)
  - `brew install git`
- - `brew install vscode`
+ - `brew install --cask visual-studio-code`
  - `brew install python3`
  - `brew install llvm`
  - `brew install docker-desktop`
