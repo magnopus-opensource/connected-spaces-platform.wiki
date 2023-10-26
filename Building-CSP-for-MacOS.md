@@ -10,7 +10,7 @@ Please install the following packages:
  - `brew install --cask visual-studio-code`
  - `brew install python3`
  - `brew install llvm`
- - `brew install docker-desktop`
+ - `brew install --cask docker`
  - `brew install cmake`
  - `pip3 install chevron`
  - `pip3 install jinja2`
