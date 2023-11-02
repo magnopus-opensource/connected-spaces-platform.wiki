@@ -1,6 +1,8 @@
 The Connected Spaces Platform communicates with the world via RESTful endpoints and WebSockets, and in order for CSP to meet its goals around interoperability, it depends on those RESTful endpoints following a spec.
 
-That spec comes in the form of an automatically generated C++ API that can be found in the [csp-services repo](https://github.com/magnopus-opensource/csp-services). Developers are able to build their own web services that implement this spec, and the implementation can then be validated by directing CSP to interface with those services.
+That spec comes in the form of an automatically generated C++ API that can be found in the [csp-services repo](https://github.com/magnopus-opensource/csp-services).
+
+Developers are able to build their own web services that implement this spec, and the implementation can then be validated by directing CSP to interface with those services.
 
 CSP consumes the C++ services API as a git submodule referencing a specific commit hash. This allows CSP to electively update which version of the services spec it uses over time.
 
