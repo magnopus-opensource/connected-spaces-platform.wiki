@@ -4,7 +4,7 @@ That spec comes in the form of an automatically generated C++ API that can be fo
 
 Developers are able to build their own web services that implement this spec, and the implementation can then be validated by directing CSP to interface with those services.
 
-CSP consumes the C++ services API as a git submodule referencing a specific commit hash. This allows CSP to electively update which version of the services spec it uses over time.
+CSP consumes the C++ services API as a **git submodule** referencing a specific commit hash. This allows CSP to electively update which version of the services spec it uses over time.
 
 What that means practically speaking, is that if you as a CSP contributor wish to make use of new features introduced to the services spec, or need to respond to changes to the spec, you will need to update the version of the services repo that the CSP submodule references.
 
