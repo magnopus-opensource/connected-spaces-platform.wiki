@@ -8,6 +8,7 @@ To achieve this, it relies on API source files including some markup/generation-
 * Only classes and functions marked with `CSP_API` are exported by the parser.
 * For classes, only public fields and functions are exported by the parser.
   * The only exception to this is constructors/destructors. Metadata _is_ generated for private constructors/destructors and has its `is_private` field set to `True`. This is needed as the wrappers need to know that a class shouldn't be publicly constructible or destructible.
+* When mutating the CSP C++ API, ensure any functions that accept enums pass those by parameters by value, not by reference. The wrapper generator does not support passing enums by reference.
 
 ## Wrapper-specific rules
 * [C interface](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/C-interface)
