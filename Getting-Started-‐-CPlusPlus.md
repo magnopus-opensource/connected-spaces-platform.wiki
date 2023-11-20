@@ -12,7 +12,7 @@ To get started with Connected Spaces Platform using C++, head on over to the [Re
 
 ## Tutorials
 
-Some basic tutorials for using Connected Spaces Platform can be found [[here | Tutorials - CPlusPlus]].
+Some basic tutorials for using Connected Spaces Platform can be found [[here | Tutorials-‐-CPlusPlus]].
 
 <br><br><br>
 
