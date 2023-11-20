@@ -4,7 +4,7 @@
   - 
 
 * Documentation
-  * [Programming Guidelines](../Programming-Guidelines)
+  * [[Programming Guidelines | Programming-Guidelines]]
   * [API Reference](https://builds.magnoboard.com/connected-spaces-platform/index.html)
   * [Branching Strategy - GitFlow](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Branching-Strategy-%E2%80%90-GitFlow)
   * [Wrapper Generator Specifications](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Wrapper-Generator-Specifications)
