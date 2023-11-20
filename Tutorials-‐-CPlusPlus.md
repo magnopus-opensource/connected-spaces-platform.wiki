@@ -1,5 +1,5 @@
-* [[Initialising CSP | Tutorials-‐-CPlusPlus--Initialising]]
-* [[Authenticating | Tutorials-‐-CPlusPlus--Authenticating]]
+* [[Initialising CSP | Tutorials-‐-CPlusPlus-‐-Initialising]]
+* [[Authenticating | Tutorials-‐-CPlusPlus-‐-Authenticating]]
 
 <br><br><br>
 
