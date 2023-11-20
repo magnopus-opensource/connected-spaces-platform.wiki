@@ -5,6 +5,11 @@
   - [[C# (Unity) | Getting-Started-‐-CSharp]]
   - [[JavaScript | Getting-Started-‐-JavaScript]]
 
+* Tutorials
+  - [[C++ | Tutorials-‐-CPlusPlus]]
+  - [[C# | Tutorials-‐-CSharp]]
+  - [[JavaScript | Tutorials-‐-JavaScript]]
+
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
   - [API Reference](https://builds.magnoboard.com/connected-spaces-platform/index.html)
