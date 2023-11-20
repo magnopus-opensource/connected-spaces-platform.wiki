@@ -11,6 +11,6 @@
 
 <div align="right">
 
-[<kbd> <br><sup>Next</sup><br><br> Tutorials - C++ - Initialising CSP ⟩<br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus)
+[<kbd> <br><sup>Next</sup><br><br> Tutorials - C++ - Initialising CSP ⟩<br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus-%E2%80%90-Initialising)
 
 </div>
