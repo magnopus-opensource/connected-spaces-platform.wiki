@@ -2,8 +2,8 @@
 
 * [[Getting Started | Getting-Started]]
   - [[C++ | Getting-Started--CPlusPlus]]
-  - [[C# | Getting-Started--CSharp]]
-  - [[TypeScript | Getting-Started--TypeScript]]
+  - [[C# (Unity) | Getting-Started--CSharp]]
+  - [[JavaScript | Getting-Started--JavaScript]]
 
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
