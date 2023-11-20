@@ -6,8 +6,8 @@
 * Documentation
   * [[Programming Guidelines | Programming-Guidelines]]
   * [API Reference](https://builds.magnoboard.com/connected-spaces-platform/index.html)
-  * [Branching Strategy - GitFlow](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Branching-Strategy-%E2%80%90-GitFlow)
-  * [Wrapper Generator Specifications](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Wrapper-Generator-Specifications)
+  * [[Branching Strategy - GitFlow | Branching-Strategy-‐-GitFlow]]
+  * [[Wrapper Generator Specifications | Wrapper-Generator-Specifications]]
   * [CSP Script System](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/CSP-Script-System)
   * [Multiplayer and State Replication](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Multiplayer-and-State-Replication)
   * [Services Abstraction Layer](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/CSP-and-the-Services-Abstraction-Layer)
