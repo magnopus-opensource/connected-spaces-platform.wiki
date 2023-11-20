@@ -1,9 +1,9 @@
 * [Home](https://github.com/magnopus-opensource/connected-spaces-platform/wiki)
 
 * [[Getting Started | Getting-Started]]
-  - [[C++ | Getting-Started--CPlusPlus]]
-  - [[C# (Unity) | Getting-Started--CSharp]]
-  - [[JavaScript | Getting-Started--JavaScript]]
+  - [[C++ | Getting-Started-‐-CPlusPlus]]
+  - [[C# (Unity) | Getting-Started-‐-CSharp]]
+  - [[JavaScript | Getting-Started-‐-JavaScript]]
 
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
