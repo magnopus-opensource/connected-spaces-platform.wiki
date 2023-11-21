@@ -46,7 +46,7 @@ userSystem->Login("<username - leave empty>", "<account email>", "<account passw
 
 // Log in using a guest account
 // The 1st parameter is the same boolean as above
-userSystem->Login(true, OnLogin);
+userSystem->LoginAsGuest(true, OnLogin);
 ```
 
 <br><br><br>
