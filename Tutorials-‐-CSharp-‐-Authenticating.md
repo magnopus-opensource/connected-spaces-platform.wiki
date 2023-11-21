@@ -51,6 +51,6 @@ OnLogin(result);
 
 <div align="left">
 
-[<kbd> <br><sup>Previous</sup><br><br>〈 Tutorials - C++ - Initialising <br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus-%E2%80%90-Initialising)
+[<kbd> <br><sup>Previous</sup><br><br>〈 Tutorials - C# - Initialising <br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CSharp-%E2%80%90-Initialising)
 
 </div>
