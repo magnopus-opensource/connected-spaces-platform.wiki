@@ -1,27 +1,29 @@
 Connected Spaces Platform needs to be initialised before making any calls to other parts of its API. For this, you will need a valid CSP tenant. If you don't already have one, you'll need to [apply for one](https://www.magnopus.com/csp/for-developers#tenant-id).
 
 ```c#
+using Csp;
+
 /* 
  * The first parameter passed to Initialise is the CHS services root URL.
  * "ogs-ostage" is the environment, and is currently the only environment publicly available for clients.
  * The last parameter is your tenant ID.
  */
-Csp.CSPFoundation.Initialise("https://ogs-ostage.magnoboard.com", "<your tenant>");
+CSPFoundation.Initialise("https://ogs-ostage.magnoboard.com", "<your tenant>");
 ```
 
 After initialising, you should then set the user agent information that will be used for all requests made by CSP.
 
 ```c#
-var userAgent = new Csp.ClientUserAgent()
+var userAgent = new ClientUserAgent()
 {
-  CSPVersion        = Csp.CSPFoundation.GetVersion(),
+  CSPVersion        = CSPFoundation.GetVersion(),
   ClientOS          = "<your current OS identifier>",
   ClientSKU         = "<an identifier for your project>",
   ClientVersion     = "<your project version identifier>",
   ClientEnvironment = "<your project environment>"
 };
 
-Csp.CSPFoundation.SetClientUserAgentInfo(userAgent);
+CSPFoundation.SetClientUserAgentInfo(userAgent);
 ```
 
 <br><br><br>
