@@ -38,11 +38,13 @@ function onLogin(result) {
 // The 4th parameter is a boolean indicating whether the user has verified their age or not, and can be null to use the value supplied during a previous call to login() or createUser()
 const result = await userSystem.login('<username - leave empty>', '<account email>', '<account password>', true);
 onLogin(result);
+result.delete();
 
 // Log in using a guest account
 // The 1st parameter is the same boolean as above
 const result = await userSystem.loginAsGuest(true);
 onLogin(result);
+result.delete();
 ```
 
 <br><br><br>
