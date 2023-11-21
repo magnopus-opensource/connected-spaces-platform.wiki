@@ -9,7 +9,7 @@ SystemsManager systemManager = SystemsManager.Get();
 UserSystem userSystem = systemManager.GetUserSystem();
 ```
 
-You can then proceed to log in using an account or as a guest user. Most endpoints in CSP are asynchronous and you will need to pass a callback to them. This callback will be called once for each progress update, and once more when the request has completed.
+You can then proceed to log in using an account or as a guest user. Most endpoints in CSP are asynchronous and will need to be awaited.
 
 ```c#
 void OnLogin(LoginStateResult result) {
@@ -29,7 +29,8 @@ void OnLogin(LoginStateResult result) {
         Console.WriteLine("User has not confirmed they are over 18! Either you are too young or should re-enter your DoB on the sign in page.");
         break;
       case ELoginStateFailureReason.Unknown:
-        // If FailureReason is unknown, check the HTTP response code. If it is 403, the provided account credentials were incorrect.
+        // If FailureReason is unknown, check the HTTP response code.
+        // If it is 403, the provided account credentials were incorrect.
         Console.WriteLine($"Request failed with HTTP response code {result.GetHttpResultCode()}");
         break;
     }
@@ -37,7 +38,8 @@ void OnLogin(LoginStateResult result) {
 }
 
 // Log in using a registered account
-// The 4th parameter is a boolean indicating whether the user has verified their age or not, and can be null to use the value supplied during a previous call to Login() or CreateUser()
+// The 4th parameter is a boolean indicating whether the user has verified their age or not,
+// and can be null to use the value supplied during a previous call to Login() or CreateUser()
 using LoginStateResult result = await userSystem.Login("<username - leave empty>", "<account email>", "<account password>", true);
 OnLogin(result);
 
