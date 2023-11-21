@@ -49,6 +49,6 @@ onLogin(result);
 
 <div align="left">
 
-[<kbd> <br><sup>Previous</sup><br><br>〈 Tutorials - C++ - Initialising <br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus-%E2%80%90-Initialising)
+[<kbd> <br><sup>Previous</sup><br><br>〈 Tutorials - JavaScript - Initialising <br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-JavaScript-%E2%80%90-Initialising)
 
 </div>
