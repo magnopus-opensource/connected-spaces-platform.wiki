@@ -7,8 +7,14 @@
 
 * Tutorials
   - [[C++ | Tutorials-‐-CPlusPlus]]
+    + [[Initialising CSP | Tutorials-‐-CPlusPlus-‐-Initialising]]
+    + [[Authenticating | Tutorials-‐-CPlusPlus-‐-Authenticating]]
   - [[C# | Tutorials-‐-CSharp]]
+    + [[Initialising CSP | Tutorials-‐-CSharp-‐-Initialising]]
+    + [[Authenticating | Tutorials-‐-CSharp-‐-Authenticating]]
   - [[JavaScript | Tutorials-‐-JavaScript]]
+    + [[Initialising CSP | Tutorials-‐-JavaScript-‐-Initialising]]
+    + [[Authenticating | Tutorials-‐-JavaScript-‐-Authenticating]]
 
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
