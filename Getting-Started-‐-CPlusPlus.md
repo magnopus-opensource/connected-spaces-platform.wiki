@@ -12,12 +12,12 @@ To get started with Connected Spaces Platform using C++, head on over to the [Re
 
 ## Tutorials
 
-Some basic tutorials for using Connected Spaces Platform can be found [[here | Tutorials-‐-CPlusPlus]].
+Some basic tutorials for using Connected Spaces Platform can be found [[here | Tutorials-‐-JavaScript]].
 
 <br><br><br>
 
 <div align="right">
 
-[<kbd> <br><sup>Next</sup><br><br> Tutorials - C++ ⟩<br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus)
+[<kbd> <br><sup>Next</sup><br><br> Tutorials - JavaScript ⟩<br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-JavaScript)
 
 </div>
