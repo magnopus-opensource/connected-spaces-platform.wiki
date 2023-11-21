@@ -44,7 +44,7 @@ void OnLogin(const csp::systems::LoginStateResult& result) {
 // The 4th parameter is a boolean indicating whether the user has verified their age or not, and can be null to use the value supplied during a previous call to Login() or CreateUser()
 userSystem->Login("<username - leave empty>", "<account email>", "<account password>", true, OnLogin);
 
-// Log in using a guest account
+// Log in as a guest user
 // The 1st parameter is the same boolean as above
 userSystem->LoginAsGuest(true, OnLogin);
 ```
