@@ -27,7 +27,8 @@ function onLogin(result) {
         console.log('User has not confirmed they are over 18! Either you are too young or should re-enter your DoB on the sign in page.');
         break;
       case Systems.ELoginStateFailureReason.Unknown:
-        // If FailureReason is unknown, check the HTTP response code. If it is 403, the provided account credentials were incorrect.
+        // If FailureReason is unknown, check the HTTP response code.
+        // If it is 403, the provided account credentials were incorrect.
         console.log('Request failed with HTTP response code ', result.GetHttpResultCode());
         break;
     }
@@ -35,7 +36,8 @@ function onLogin(result) {
 }
 
 // Log in using a registered account
-// The 4th parameter is a boolean indicating whether the user has verified their age or not, and can be null to use the value supplied during a previous call to login() or createUser()
+// The 4th parameter is a boolean indicating whether the user has verified their age or not,
+// and can be null to use the value supplied during a previous call to login() or createUser()
 const result = await userSystem.login('<username - leave empty>', '<account email>', '<account password>', true);
 onLogin(result);
 result.delete();
