@@ -49,4 +49,10 @@ userSystem->Login("<username - leave empty>", "<account email>", "<account passw
 userSystem->Login(true, OnLogin);
 ```
 
-TODO: Cover third-party authentication
+<br><br><br>
+
+<div align="left">
+
+[<kbd> <br><sup>Previous</sup><br><br>〈 Tutorials - C++ - Initialising <br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus-%E2%80%90-Initialising)
+
+</div>
