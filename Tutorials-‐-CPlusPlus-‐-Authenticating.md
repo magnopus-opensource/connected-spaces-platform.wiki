@@ -8,7 +8,7 @@ csp::systems::SystemsManager& systemManager = csp::systems::SystemsManager::Get(
 csp::systems::UserSystem* userSystem = systemManager.GetUserSystem();
 ```
 
-You can then proceed to log in using an account or as a guest user. Most endpoints in CSP are asynchronous and you will need to pass a callback to them.
+You can then proceed to log in using an account or as a guest user. Most endpoints in CSP are asynchronous and you will need to pass a callback to them. This callback will be called once for each progress update, and once more when the request has completed.
 
 ```c++
 void OnLogin(const csp::systems::LoginStateResult& result) {
