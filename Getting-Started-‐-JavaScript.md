@@ -1,6 +1,6 @@
 ## Adding Connected Spaces Platform to your project
 
-Connected Spaces Platform for Web is [hosted on npmjs](https://www.npmjs.com/package/connected-spaces-platform.web).
+Connected Spaces Platform for Web is [hosted on npmjs](https://www.npmjs.com/package/connected-spaces-platform.web).<br>
 Add it to your project using `npm install connected-spaces-platform.web`
 
 
