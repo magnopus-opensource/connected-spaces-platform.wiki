@@ -1,8 +1,6 @@
 Connected Spaces Platform needs to be initialised before making any calls to other parts of its API. For this, you will need a valid CSP tenant. If you don't already have one, you'll need to [apply for one](https://www.magnopus.com/csp/for-developers#tenant-id).
 
 ```c#
-#include "CSP/CSPFoundation.h"
-
 /* 
  * The first parameter passed to Initialise is the CHS services root URL.
  * "ogs-ostage" is the environment, and is currently the only environment publicly available for clients.
