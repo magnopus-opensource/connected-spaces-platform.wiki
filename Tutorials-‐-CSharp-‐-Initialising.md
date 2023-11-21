@@ -14,7 +14,7 @@ CSPFoundation.Initialise("https://ogs-ostage.magnoboard.com", "<your tenant>");
 After initialising, you should then set the user agent information that will be used for all requests made by CSP.
 
 ```c#
-var userAgent = new ClientUserAgent()
+using var userAgent = new ClientUserAgent()
 {
   CSPVersion        = CSPFoundation.GetVersion(),
   ClientOS          = "<your current OS identifier>",
