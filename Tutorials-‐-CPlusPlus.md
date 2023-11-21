@@ -1,3 +1,6 @@
+_NOTE: Before getting started with Connected Spaces Platform, please ensure that you have registered for an account and a tenant._
+
+Basic Tutorials:
 * [[Initialising CSP | Tutorials-‐-CPlusPlus-‐-Initialising]]
 * [[Authenticating | Tutorials-‐-CPlusPlus-‐-Authenticating]]
 
