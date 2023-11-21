@@ -19,7 +19,7 @@ userAgent.CSPVersion        = csp::CSPFoundation::GetVersion();
 userAgent.ClientOS          = "<your current OS identifier>";
 userAgent.ClientSKU         = "<an identifier for your project>";
 userAgent.ClientVersion     = "<your project version identifier>";
-userAgent.ClientEnvironment = "ODev";
+userAgent.ClientEnvironment = "<your project environment>";
 
 csp::CSPFoundation::SetClientUserAgentInfo(userAgent);
 ```
