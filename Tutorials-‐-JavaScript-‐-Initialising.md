@@ -27,6 +27,7 @@ userAgent.clientVersion     = '<your project version identifier>';
 userAgent.clientEnvironment = '<your project environment>';
 
 CSPFoundation.setClientUserAgentInfo(userAgent);
+userAgent.delete();
 ```
 
 <br><br><br>
