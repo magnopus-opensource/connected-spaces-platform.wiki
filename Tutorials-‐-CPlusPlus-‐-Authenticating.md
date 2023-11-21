@@ -33,7 +33,8 @@ void OnLogin(const csp::systems::LoginStateResult& result) {
         std::cout << "User has not confirmed they are over 18! Either you are too young or should re-enter your DoB on the sign in page." << std::endl;
         break;
       case csp::systems::ELoginStateFailureReason::Unknown:
-        // If FailureReason is unknown, check the HTTP response code. If it is 403, the provided account credentials were incorrect.
+        // If FailureReason is unknown, check the HTTP response code.
+        // If it is 403, the provided account credentials were incorrect.
         std::cout << "Request failed with HTTP response code " << result.GetHttpResultCode() << std::endl;
         break;
     }
