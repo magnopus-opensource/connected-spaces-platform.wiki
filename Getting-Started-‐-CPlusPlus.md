@@ -18,6 +18,6 @@ Some basic tutorials for using Connected Spaces Platform can be found [[here | T
 
 <div align="right">
 
-[<kbd> <br><sup>Next</sup><br><br> Tutorials - JavaScript ⟩<br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus)
+[<kbd> <br><sup>Next</sup><br><br> Tutorials - C++ ⟩<br> </kbd>](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Tutorials-%E2%80%90-CPlusPlus)
 
 </div>
