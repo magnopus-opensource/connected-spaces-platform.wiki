@@ -42,9 +42,13 @@ Here is a high-level overview of how a change moves from development through to 
 
 Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge the branch.
 
+**Merges to `develop` should use Squash and Merge.**
+
 ### Release Preparation
 
 When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by pushing the `develop` branch up to `staging`. Further changes can be pushed from `develop` via PR to `staging` to iterate on the release candidate.
+
+**Merges to `staging` should use `Create a merge commit` merge type. NOT `Squash` or `Rebase`!**
 
 ### Testing
 
@@ -53,6 +57,8 @@ The `staging` branch is used as a testing platform. Users can validate the relea
 ### Release Deployment
 
 Once the `staging` branch, has been deemed to be stable and fulfil its goals (stability, feature requirements, etc) it is merged into `main` via PR. A new tag is created on `main` to mark the release version, a new GitHub release is generated, and new `npm` packages are produced.
+
+**Merges to `main` should use `Create a merge commit` merge type. NOT `Squash` or `Rebase`!**
 
 ### Maintenance and Hotfixes
 
