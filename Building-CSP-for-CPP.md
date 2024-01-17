@@ -36,7 +36,7 @@ First of all you'll need to run the following script:
 
 > <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/6f0a48cb-29eb-479c-84b2-dc694915e993" width="50%" height="50%">
 
-5. Select the `ReleaseDLL` option in the build configuration settings alongside `x64` click the **Green Hammer** to start the build.
+5. Ensuring you have the `Tests` projected selected as your Startup Project, select the `ReleaseDLL` option in the build configuration settings alongside `x64` click the **Green Hammer** to start the build.
 > <img src="https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/22b799ce-1162-4a75-bd9e-475573345c90" width="30%" height="30%">
 
 ## Where is the file output?
