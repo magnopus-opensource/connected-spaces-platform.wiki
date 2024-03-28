@@ -66,7 +66,7 @@ The Client must wait for the callback to be triggered before assuming the Space 
 void SpaceSystem::ExitSpace(NullResultCallback Callback)
 ```
 
-This call unsubscribes from the scopes that have been set so far.
+This call unsubscribes from the scopes that have been set so far. It also clears all local Entity objects within CSP, along with any pending updates.
 The client must wait for the callback to be triggered before assuming the Space has been left successfully.
 
 ## 6. Log Out
