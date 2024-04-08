@@ -19,7 +19,7 @@
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
   - [API Reference](https://builds.magnoboard.com/connected-spaces-platform/index.html)
-  - [[Branching Strategy - GitFlow | Branching-Strategy-‐-GitFlow]]
+  - [[Branching Strategy | Branching-Strategy]]
   - [[Wrapper Generator Specifications | Wrapper-Generator-Specifications]]
   - [[CSP Script System | CSP-Script-System]]
   - [[CSP Expected Application Flow |CSP-Expected-Application-Flow]]
