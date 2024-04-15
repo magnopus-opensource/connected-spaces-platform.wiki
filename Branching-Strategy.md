@@ -1,41 +1,41 @@
 
-The Connected Spaces Platform team uses a branching strategy initially inspired by the [GitFlow](#gitflow) branching methodology to streamline the development process and ensure a structured workflow. There have been iterations made to this original strategy to support the process as the team wish for it to work. As such, it cannot be directly compared with GitFlow.
+The Connected Spaces Platform team uses a branching strategy initially inspired by the [GitFlow](#gitflow) branching methodology to streamline the development process and ensure a structured workflow. There have been iterations made to this original strategy to support the process as the team wish for it to work. Therefore, it cannot be directly compared with GitFlow.
+
 This document outlines the branching strategy as defined by the team.
 
 ## Branches
 
 ### [develop](https://github.com/magnopus-opensource/connected-spaces-platform/tree/develop)
 
-The develop branch serves as the main branch for ongoing development. It is locked to direct commits, and all new features and fixes will land in this branch after undergoing the Pull Request (PR) approval process. PR's at this level undergo build checks and tests, and require 2 review approvals to pass. PR's into `develop`should use the `Squash and Merge` merge option in GitHub when the PR contains more than 1 commit, to compact commit history. When doing so, please leave the commit description in its auto-generated form, as this helps generate correct readme notes.
+The develop branch serves as the main branch for ongoing development. It is locked to prevent direct commits. As such, any new features and fixes must go through the Pull Request (PR) approval process before landing in this branch. PRs at this level undergo build checks and tests, and require 2 review approvals to pass. PRs targeting `develop` should use the `Squash and merge` option in GitHub when the PR contains multiple commits to keep commit history clean. When doing so, please leave the commit description in its auto-generated form, as this helps generate correct changelog notes.
 
 ### staging/*
 
-We use the above naming convention to stage versions ready for release. Branches must follow the above pattern, where * indicates a wildcard. Our standards for names of these branches follow our version numbering guidelines and as such, are expected to look like so: `staging/v1.23.4`
-Creation, modification and deletion of these branches are restricted to CSP members. `main` can only accept PR's from branches following this convention, any other names will be rejected in the PR Checks process.
+When preparing for a new release, a new staging branch is created based off of the current `develop` branch. Naming of these staging branches are enforced and must follow the pattern `staging/v<Major>.<Minor>.<Patch>`. Branches that begin with `staging/` are locked and creation, modification and deletion of these branches is restricted to CSP members. The `main` branch can only accept PRs from branches following this convention; Any other names will be rejected automatically during the PR checking process.
 
-To create a branch for staging purposes, base the new branch on `develop`, which should already contain merged PR's for the expected upcoming release. It is not expected that the staging branch be a long term branch, it should be created when a release is required and deleted following a PR merge to `main`.
+Once the staging branch is merged into `main`, it should be deleted.
 
 ### [main](https://github.com/magnopus-opensource/connected-spaces-platform/tree/main)
 
-The main branch is used almost exclusively for hosting release versions of the Connected Spaces Platform Library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. The main branch is considered the primary dependency for support requests and bug reports from third parties. PR build/test checks do not run on this branch, but a check for source branch of the PR does occur, which will only allow a PR that comes from a branch of the `staging/*`naming convention.
+The `main` branch is used ~almost~ exclusively for hosting release versions of the Connected Spaces Platform library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. ~The `main` branch is considered the primary dependency for support requests and bug reports from third parties~ _(I feel that this isn't true, as bugs are typically assigned to a version. The state of `main` can change at any time)_. PR checks do not run on this branch~, but a check for source branch of the PR does occur, which will only allow a PR that comes from a branch of the `staging/*`naming convention~ _(Redundant as already stated above)_.
 
 ### Development Branches
 
-Akin to _Feature Branches_ in strict GitFlow, these cover any change needed to the codebase. They they all follow the same conventions and standards.
+Akin to _Feature Branches_ in ~strict~ GitFlow, these cover any change needed to the codebase. They ~they~ all follow the same conventions and standards. These branches are to be made as and when they are needed, though they must follow specific naming patterns.
 
-These branches are to be made as and when they are needed, though they must follow specific naming patterns.
+If the work being done is based on a Jira ticket, the ticket ID should be included in the branch name. If there is no ticket for the work, you may use `NT-0` in place of the ticket ID.
 
-If the work being done is based on a Jira ticket, you will need the ticket ID to name the branch. If there is no ticket for the work, you may put NT-0.
-
-> `Ticket-ID_Title_Example`
-> * Ticket-ID - Either a Jira ticket ID (such as TIC-267, or TC-3012), or NT-0 otherwise.
-> * Title - The title should summarise the work being done in the branch, it should not be overly long or too technical, but it should give the general reader an idea of the branches purpose. Any spaces that would be in the branch title, should be replaced with underscores (_).
+> `<work type>/XX-YY_Title`
+> * work type - A label denoting what kind of work this branch covers. Should be one of either `fix`, `feature`, `doc`, or `misc`. `misc` branches cover refactoring work, style changes/fixes, and other work that does not fit in the aforementioned labels.
+> * XX-YY - Either a Jira ticket ID (such as `TIC-267`, or `TC-3012`), or `NT-0`.
+> * Title - The title should summarise the work being done in the branch. It should not be overly long or too technical, but it should give the ~general~ reader a general idea of the branch's purpose. Any spaces that would be in the branch title should be replaced with underscores (_).
 
 Example branch names:
 
-* `NT-0_hotfixing_token_refresh_expiry_failure`
-* `TIC-456_Adding_Geolocation_System`
-* `TIC-5398_Creating_new_doxygen_pages`
+* `fix/NT-0_Token_refresh_expiry_failure_hotfix`
+* `feature/TIC-456_Add_Geolocation_System`
+* `feature/TIC-5398_Create_new_doxygen_pages`
+* `misc/NT-0_Fix_broken_formatting_in_UserSystem`
 
 ## Branching Workflow
 
@@ -45,30 +45,31 @@ Here is a high-level overview of how a change moves from development through to 
 
 ### Development
 
-Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge the branch. While not currently enforced by rule, we advise and expect that branches have a singular focus. 
-This means that fixes should not appear in a feature branch, and instead fixes should exist in a purpose made branch and merged separately. The same expectation applies to documentation changes or refactors that are unrelated to a feature being developed. It is acceptable and expected to have tests included in branches where features or fixes require them.
+Developers create branches off the `develop` branch for implementing changes. Once complete, they initiate a PR to merge this branch back into `develop`. While not currently enforced by rule, we advise and expect that branches have a singular focus.
+This means that fixes should not appear in a feature branch, and should instead exist in a purpose-made branch and merged separately. The same expectation applies to documentation changes or refactors that are unrelated to a feature being developed. It is acceptable and expected to have tests included in branches where features or fixes require them.
 
 *Note that it is possible to work with multiple branches locally if there is a non-merged fix required for an in-development feature.* 
 
-**Merges to `develop` should use Squash and Merge.**
-If there is only 1 commit in the PR, it is acceptable to use `Create a merge commit`.
+~**Merges to `develop` should use `Squash and merge`.**
+If there is only 1 commit in the PR, it is acceptable to use `Rebase and merge`.~
+_(Redundant as it is already mentioned above)_
 
 ### Release Preparation
 
-When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by creating a branch based off of `devlop`, in the naming convention `staging/*`. Further changes can be pushed from `develop` via PR to the new staging branch to iterate on the release candidate.
+When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by creating a branch based off of the `develop` branch using the naming convention mentioned previously (ie `staging/*`). Further changes can be pushed from `develop` via PR to the new staging branch to iterate on the release candidate.
 
-**Merges to `staging` should use `Create a merge commit` merge type. NOT `Squash` or `Rebase`!**
+**PRs for merging staging branches into the `main` branch should be merged using a regular merge commit, NOT `Squash` or `Rebase`!**
 
 
 ### Release Deployment
 
-Once the `staging/*` branch has been deemed to be stable and fulfill its goals (stability, feature requirements, etc) it is merged into `main` via PR. A new tag is created on `main` to mark the release version, a new GitHub release is generated, and new `npm` packages are produced.
+Once the staging branch has been deemed to be stable and fulfil its goals (stability, feature requirements, etc) it is merged into `main` via PR. After merging, a publish is kicked off on TeamCity. This will create a new tag for the release on the `main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs.
 
-**Merges to `main` should use `Create a merge commit` merge type. NOT `Squash` or `Rebase`!**
+~**Merges to `main` should use `Create a merge commit` merge type. NOT `Squash` or `Rebase`!**~ _(Redundant as already mentioned above)_
 
 ### Maintenance and Hotfixes
 
-If any critical issues arise in a release version, a hotfix must be created as a fix branch and merged to `devlop` and go through `staging/*`as per any other release, with a relevant version number increment.
+If any critical issues arise in a release version, a hotfix must be created as a fix branch and merged into the `develop` branch, then go through `staging/*`as per any other release, with a relevant version number increment.
 
 ## Examples
 
@@ -90,7 +91,7 @@ Below are some example scenarios illustrating how the process and workflow works
 3. Once validated as a stable and complete release candidate, a PR is made to move `staging/*` into `main`.
 4. Once merged into `main`, a tag is applied to mark the version, and builds are made of the associated packages.
 
-## GitFlow 
+~## GitFlow 
 
 GitFlow is a well established workflow with Git. Here are some links and information you can use to have a better understanding of where the idea came from, and how the process works.
 
@@ -98,7 +99,9 @@ GitFlow is a well established workflow with Git. Here are some links and informa
 * http://datasift.github.io/gitflow/IntroducingGitFlow.html
 * https://nvie.com/posts/a-successful-git-branching-model/
 
-Below is a visual representation of the GitFlow strategy, though note that since we take the workflow as inspiration rather than dogma, our branch names differ and some of the use cases depicted may be handled differently.
+Below is a visual representation of the GitFlow strategy, though note that since we take the workflow as inspiration rather than dogma, our branch names differ and some of the use cases depicted may be handled differently.~
 <p align="center">
 <img src="https://nvie.com/img/git-model@2x.png" alt="An image of the GitFlow model" width="50%" margin="auto"/>
 </p>
+
+_(Is it worth even mentioning GitFlow and linking to docs on it? We just described exactly what our branching strategy is, so this information seems redundant and also potentially confusing)_
