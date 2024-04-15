@@ -91,15 +91,15 @@ Below are some example scenarios illustrating how the process and workflow works
 3. Once validated as a stable and complete release candidate, a PR is made to move `staging/*` into `main`.
 4. Once merged into `main`, a tag is applied to mark the version, and builds are made of the associated packages.
 
-~## GitFlow 
+## GitFlow 
 
-GitFlow is a well established workflow with Git. Here are some links and information you can use to have a better understanding of where the idea came from, and how the process works.
+~GitFlow is a well established workflow with Git. Here are some links and information you can use to have a better understanding of where the idea came from, and how the process works.~
 
 * https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 * http://datasift.github.io/gitflow/IntroducingGitFlow.html
 * https://nvie.com/posts/a-successful-git-branching-model/
 
-Below is a visual representation of the GitFlow strategy, though note that since we take the workflow as inspiration rather than dogma, our branch names differ and some of the use cases depicted may be handled differently.~
+~Below is a visual representation of the GitFlow strategy, though note that since we take the workflow as inspiration rather than dogma, our branch names differ and some of the use cases depicted may be handled differently.~
 <p align="center">
 <img src="https://nvie.com/img/git-model@2x.png" alt="An image of the GitFlow model" width="50%" margin="auto"/>
 </p>
