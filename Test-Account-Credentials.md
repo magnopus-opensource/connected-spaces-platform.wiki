@@ -2,8 +2,7 @@
 
 If you want to run tests locally, you will need to create a `test_account_creds.txt` file in the following locations:
 
-C++ and C#
-- connected-spaces-platform\Tests\Binaries\x64\DebugDLL-CSharp
+C++
 - connected-spaces-platform\Tests\Binaries\x64\DebugDLL
 
 WASM
