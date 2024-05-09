@@ -52,3 +52,5 @@ OrgAdminLoginPassword <Organization admin test account password>
 ## Organization Test Account Requirements
 
 * The organization account **must** belong to an OKO_TESTS Organization and have **both** the `member` and `admin` roles.
+* Note: the email address is preceeded with the **OrgAdminLoginEmail** keyword.
+* Note: the password is on a new line and preceeded with the **OrgAdminLoginPassword** keyword.
