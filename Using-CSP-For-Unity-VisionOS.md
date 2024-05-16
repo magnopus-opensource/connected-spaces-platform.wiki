@@ -19,7 +19,7 @@ When the developer reaches the XCode project phase of the build pipeline, and in
 The issue can be worked around by explicitly telling the compiler _not_ to strip certain symbols matching a given pattern. You can do this by:
 1. Navigating to the Build Settings of your generated XCode project
 2. Finding the section titled Other Linker Flags
-3. For each general category of symbols that have been stripped, adding an additional linker flag of the form `-WI, -exported_symbol,_MySymbolPatternToMatch*`
+3. For each general category of symbols that have been stripped, adding an additional linker flag of the form `-Wl, -exported_symbol,_MySymbolPatternToMatch*`
 
 ![image](https://github.com/magnopus-opensource/connected-spaces-platform/assets/99482500/c8bb4fd4-52a3-4a09-855c-de209f411895)
 
