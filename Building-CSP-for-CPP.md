@@ -16,13 +16,19 @@ This script will install the Windows Package Manager Chocolatey and the followin
 
 Additionally, you will also need two specific SDK versions:
 * Windows SDK version 1809 (10.0.17763.0) - Required to build the C++ code.
+
 * .Net Developer Pack 4.7.1 - required to load and build the C# tests.
 
 If you have installed MS Visual Studio 2019/2017, you can get these from the installer.
+
 If you have installed MS Visual Studio 2022, then these will not be available and will need downloaded directly:
+
 Windows SDK: https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/ search the page for "1809"
+
 or use chocolatey: `choco install windows-sdk-10-version-1809-all`
+
 .Net developer pack: https://dotnet.microsoft.com/en-us/download/visual-studio-sdks?cid=getdotnetsdk search the page for "4.7.1"
+
 or use chocolatey: `choco install netfx-4.7.1`
 
 ## Running docker-desktop with WSL2 (Windows)
