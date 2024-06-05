@@ -35,6 +35,7 @@ Individual tests can be selected to run by passing the test name to the script w
 After you have run the commands in [Build Foundation on Web locally](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-Foundation-for-Web-locally), you can replace the files in `Tests/Web/html/node_modules/@magnopus/com.magnopus.olympus.foundation.web/` with the WASM wrapper Foundation files in `Tools/WrapperGenerator/Output/TypeScript`. <br>
 **In addition** you will have to copy the WASM binaries to the corresponding Tests Release/Debug folder. <br>
 For instance: if you've built the debug Foundation version you will have to copy all the files from `Library/Binaries/wasm/Debug` into `Tests/Web/html/node_modules/@magnopus/com.magnopus.olympus.foundation.web/Debug`.<br>
+
 **NOTE**: If you'll be testing next locally, 
 * Make sure to restart the local HTTP server
 * Make sure to trigger an "Empty cache and and hard refresh" (In Chrome, right click on the Refresh button and select the option) after copying newly built wrapper or binary files.
