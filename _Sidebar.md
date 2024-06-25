@@ -50,6 +50,6 @@
 * Using
   - [[Using CSP for Web | Using-CSP-for-Web]]
   - [[Using CSP for Unity | Using-CSP-For-Unity]]
-    + [[Using CSP for Unity - VisionOS | Using-CSP-For-Unity---VisionOS]]
+    + [[Using CSP for Unity - VisionOS | Using-CSP-for-Unity-‐-VisionOS]]
   - [[Expected Application Flow | CSP-Expected-Application-Flow]]
   - [[Writing CSP Scripts | Writing-CSP-Scripts]]
