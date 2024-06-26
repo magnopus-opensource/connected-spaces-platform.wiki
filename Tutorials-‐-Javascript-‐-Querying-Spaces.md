@@ -4,7 +4,7 @@ The code snippet below, shows how to retrieve the singleton instance for `SpaceS
 
 `const spaceSystem = systemsManager.getSpaceSystem();`
 
-You can then proceed to log in using an account or as a guest user, as described in the previous tutorial, entitled “Authentication”.
+You can then proceed to log in using an account or as a guest user, as described in the previous tutorial, entitled “Authenticating”.
 
 
 ### Retrieving all spaces associated with the currently logged in user
