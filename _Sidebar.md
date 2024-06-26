@@ -9,6 +9,7 @@
   - [[C++ | Tutorials-‐-CPlusPlus]]
     + [[Initialising CSP | Tutorials-‐-CPlusPlus-‐-Initialising]]
     + [[Authenticating | Tutorials-‐-CPlusPlus-‐-Authenticating]]
+    + [[Querying Spaces| Tutorials-‐-CPlusPlus-‐-Querying Spaces]]
   - [[C# | Tutorials-‐-CSharp]]
     + [[Initialising CSP | Tutorials-‐-CSharp-‐-Initialising]]
     + [[Authenticating | Tutorials-‐-CSharp-‐-Authenticating]]
