@@ -13,6 +13,7 @@
   - [[C# | Tutorials-‐-CSharp]]
     + [[Initialising CSP | Tutorials-‐-CSharp-‐-Initialising]]
     + [[Authenticating | Tutorials-‐-CSharp-‐-Authenticating]]
+    + [[Querying Spaces | Tutorials-‐-CSharp-‐-Querying Spaces]]
   - [[JavaScript | Tutorials-‐-JavaScript]]
     + [[Initialising CSP | Tutorials-‐-JavaScript-‐-Initialising]]
     + [[Authenticating | Tutorials-‐-JavaScript-‐-Authenticating]]
