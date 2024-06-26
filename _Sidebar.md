@@ -17,6 +17,7 @@
   - [[JavaScript | Tutorials-‐-JavaScript]]
     + [[Initialising CSP | Tutorials-‐-JavaScript-‐-Initialising]]
     + [[Authenticating | Tutorials-‐-JavaScript-‐-Authenticating]]
+    + [[Querying Spaces| Tutorials-‐-JavaScript-‐-Querying Spaces]]
 
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
