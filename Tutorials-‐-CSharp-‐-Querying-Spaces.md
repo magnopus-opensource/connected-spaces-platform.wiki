@@ -9,7 +9,7 @@ using Csp.Systems;
 var spaceSystem = Csp.Systems.SystemsManager.Get().GetSpaceSystem();
 ```
 
-You can then proceed to log in using an account or as a guest user, as described in the previous tutorial, entitled “Authentication”.
+You can then proceed to log in using an account or as a guest user, as described in the previous tutorial, entitled “Authenticating”.
 
 
 
