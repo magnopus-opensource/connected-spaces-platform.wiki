@@ -10,7 +10,7 @@ csp::systems::SystemsManager& systemManager = csp::systems::SystemsManager::Get(
 csp::systems::SpaceSystem* spaceSystem = SystemsManager.GetSpaceSystem();
 ```
 
-You can then proceed to log in using an account or as a guest user, as described in the previous tutorial, entitled “Authentication”.
+You can then proceed to log in using an account or as a guest user, as described in the previous tutorial, entitled “Authenticating”.
 
 
 ### Retrieving all spaces associated with the currently logged in user
