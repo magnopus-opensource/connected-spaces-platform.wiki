@@ -10,7 +10,7 @@ Add your component code, using the other components as examples.
 ```cpp
 enum class MyPropertyKeys
 {
-	Name,
+	ImageURL,
 	Num
 };
 
@@ -18,8 +18,8 @@ class CSP_API MyComponent : public ComponentBase
 {
 public:
 	MyComponent(SpaceEntity* Parent);
-	const csp::common::String& GetName() const;
-	void SetName(const csp::common::String& Value);
+	const csp::common::String& GetImageURL() const;
+	void SetImageURL(const csp::common::String& Value);
 };
 ```
 
@@ -27,19 +27,19 @@ public:
 ```cpp
 MyComponent::MyComponent(SpaceEntity* Parent) : ComponentBase(ComponentType::MyComponent, Parent)
 {
-	Properties[static_cast<uint32_t>(MyPropertyKeys::Name)]				= "";
+	Properties[static_cast<uint32_t>(MyPropertyKeys::ImageURL)]				= "";
 
 	SetScriptInterface(CSP_NEW MyComponentScriptInterface(this));
 }
 
-const csp::common::String& MyComponent::GetName() const
+const csp::common::String& MyComponent::GetImageURL() const
 {
-	return GetStringProperty(static_cast<uint32_t>(MyPropertyKeys::Name));
+	return GetStringProperty(static_cast<uint32_t>(MyPropertyKeys::ImageURL));
 }
 
-void MyComponent::SetName(const csp::common::String& Value)
+void MyComponent::SetImageURL(const csp::common::String& Value)
 {
-	SetProperty(static_cast<uint32_t>(MyPropertyKeys::Name), Value);
+	SetProperty(static_cast<uint32_t>(MyPropertyKeys::ImageURL), Value);
 }
 ```
 
@@ -76,7 +76,7 @@ class MyComponentScriptInterface : public ComponentScriptInterface
 public:
 	MyComponentScriptInterface(MyComponent* InComponent = nullptr);
 
-	DECLARE_SCRIPT_PROPERTY(std::string, Name);
+	DECLARE_SCRIPT_PROPERTY(std::string, ImageURL);
 }
 ```
 **MyComponentScriptInterface.cpp**
@@ -85,7 +85,7 @@ MyComponentScriptInterface::MyComponentScriptInterface(MyComponent* InComponent)
 {
 }
 
-DEFINE_SCRIPT_PROPERTY_STRING(MyComponent, Name);
+DEFINE_SCRIPT_PROPERTY_STRING(MyComponent, ImageURL);
 ```
 
 Secondly, within `Library/src/Multiplayer/Script/EntityScriptBinding.cpp`, in the `Bind` and `BindComponents` functions, ensure that handling of your new component is added. This gives scripts access to properties and functions of the component.
@@ -95,7 +95,7 @@ Secondly, within `Library/src/Multiplayer/Script/EntityScriptBinding.cpp`, in th
     Module->class_<MyComponentScriptInterface>("MyComponent")
 		.constructor<>()
 		.base<ComponentScriptInterface>()
-		.PROPERTY_GET_SET(MyComponent, Name, "name")
+		.PROPERTY_GET_SET(MyComponent, ImageURL, "imageURL")
 
 // Bind
 .fun<&EntityScriptInterface::GetComponentsOfType<MyComponentScriptInterface, ComponentType::MyComponent>>("getMyComponents")
