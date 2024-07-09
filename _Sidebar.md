@@ -22,6 +22,7 @@
 * Documentation
   - [[Programming Guidelines | Programming-Guidelines]]
   - [API Reference](https://builds.magnoboard.com/connected-spaces-platform/index.html)
+  - [[Adding Components to the Codebase | A-guide-to-adding-new-Components-to-the-codebase]]
   - [[Branching Strategy | Branching-Strategy]]
   - [[Wrapper Generator Specifications | Wrapper-Generator-Specifications]]
   - [[CSP Script System | CSP-Script-System]]
