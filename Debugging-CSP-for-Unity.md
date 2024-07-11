@@ -1,4 +1,4 @@
-> :warning: _This tutorial is for debugging the native Foundation DLL. If you are trying to debug the # wrapper code, you can do this directly from your Unity project's generated Visual Studio project._
+> :warning: _This tutorial is for debugging the native CSP DLL. If you are trying to debug the C# wrapper code, you can do this directly from your Unity project's generated Visual Studio project._
 
 <br>
 
@@ -10,8 +10,8 @@ This guide assumes the developer is working on a Windows PC using Visual Studio.
     - `git fetch --all`
 4. Checkout the tag that matches your current CSP package version.
     - eg. `git checkout tags/v3.1.245 -b v3.1.245-branch`
-    - This is required as the source you use to debug must be the same as the source that was used to build the Unity package. Visual Studio's debugger will load the required debug symbols from the PDB provided with the Foundation for Unity package, so you do not need to build locally.
-5. Run `generate_solution.bat` to generate the Foundation project and solution files.
+    - This is required as the source you use to debug must be the same as the source that was used to build the Unity package. Visual Studio's debugger will load the required debug symbols from the PDB provided with the CSP package, so you do not need to build locally.
+5. Run `generate_solution.bat` to generate the CSP project and solution files.
     - You _must_ re-run `generate_solution.bat` every time you pull latest, check out a different branch/tag, or make changes to the public headers.
     - This will ensure that your project file is up-to-date in case any new files were added or old ones removed.
 6. Open `ConnectedSpacesPlatform.sln` in Visual Studio, switch to the `DebugDLL-CSharp` configuration, and make sure the target platform is x64 and not Android.
