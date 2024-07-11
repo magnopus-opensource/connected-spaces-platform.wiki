@@ -8,7 +8,7 @@ This guide assumes the developer is working on a Windows PC using Visual Studio.
 2. Navigate to your local CSP repository.
 3. Fetch the latest tags.
     - `git fetch --all`
-4. Checkout the tag that matches your current Foundation for Unity package version.
+4. Checkout the tag that matches your current CSP package version.
     - eg. `git checkout tags/v3.1.245 -b v3.1.245-branch`
     - This is required as the source you use to debug must be the same as the source that was used to build the Unity package. Visual Studio's debugger will load the required debug symbols from the PDB provided with the Foundation for Unity package, so you do not need to build locally.
 5. Run `generate_solution.bat` to generate the Foundation project and solution files.
