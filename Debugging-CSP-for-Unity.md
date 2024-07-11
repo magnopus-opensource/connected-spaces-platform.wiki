@@ -5,7 +5,7 @@
 This guide assumes the developer is working on a Windows PC using Visual Studio.
 
 1. If you haven't already done so already, please follow the [C# Buiild instructions](https://github.com/magnopus-opensource/connected-spaces-platform/wiki/Building-CSP-for-CSharp) to generate a locally debuggable version of the library.
-2. Navigate to your local Foundation repository.
+2. Navigate to your local CSP repository.
 3. Fetch the latest tags.
     - `git fetch --all`
 4. Checkout the tag that matches your current Foundation for Unity package version.
