@@ -31,6 +31,8 @@ or use chocolatey: `choco install windows-sdk-10-version-1809-all`
 
 or use chocolatey: `choco install netfx-4.7.1`
 
+Note that if you are running VS2022, you will also need to install the MSVC build tools v142 as an individual component in the Visual Studio Installer.
+
 ## Running docker-desktop with WSL2 (Windows)
 Windows: Docker-Desktop is known to have issues with WSL so some further steps are needed to function as expected
 1. Open PowerShell as Administrator and run `wsl --install` This will install WSL2
