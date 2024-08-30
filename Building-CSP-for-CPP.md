@@ -48,6 +48,7 @@ First of all you'll need to run the following script:
 > If you would like to run docker-desktop using wsl please make sure sure you follow **Running docker-desktop with WSL2** above .
 3. Open Command Line and run `generate_solution.bat` to generate the Foundation solution.
  > If you get an error with premake not found, this is the first module built so you'll need to checkout the submodules with `git submodule update --init --recursive`.
+ > You may need to build premake manually to get past this step, by opening `"..\modules\premake\build\bootstrap\Premake5.sln"` in Visual Studio and building the solution.
 4. Double click `ConnectedSpacesPlatform.sln` to open up the Foundation Project in your chosen IDE (For this walk through we will be using Rider).
 >  This will take some time but its loaded it should look like this:
 
