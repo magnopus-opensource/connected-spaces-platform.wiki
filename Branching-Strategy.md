@@ -7,17 +7,17 @@ This document outlines the branching strategy as defined by the team.
 
 ### [develop](https://github.com/magnopus-opensource/connected-spaces-platform/tree/develop)
 
-The develop branch serves as the main branch for ongoing development. It is locked to prevent direct commits. As such, any new features and fixes must go through the Pull Request (PR) approval process before landing in this branch. PRs at this level undergo build checks and tests, and require 2 review approvals to pass. PRs targeting `develop` should use the `Squash and merge` option in GitHub when the PR contains multiple commits to keep commit history clean. When doing so, please leave the commit description in its auto-generated form, as this helps generate correct changelog notes.
+The develop branch serves as the primary branch for ongoing development. It is locked to prevent direct commits. As such, any new features and fixes must go through the Pull Request (PR) approval process before landing in this branch. PRs at this level undergo build checks and tests, and require 2 review approvals to pass. PRs targeting `develop` should use the `Squash and merge` option in GitHub when the PR contains multiple commits to keep commit history clean. When doing so, please leave the commit description in its auto-generated form, as this helps generate correct changelog notes.
 
 ### staging/*
 
-When preparing for a new release, a new staging branch is created based off of the current `develop` branch. Naming of these staging branches are enforced and must follow the pattern `staging/v<Major>.<Minor>.<Patch>`. Branches that begin with `staging/` are locked and creation, modification and deletion of these branches is restricted to CSP members. The `main` branch can only accept PRs from branches following this convention; Any other names will be rejected automatically during the PR checking process.
+When preparing for a new release, a new staging branch is created based off the current `develop` branch. Naming of these staging branches are enforced and must follow the pattern `staging/v<Major>.<Minor>.<Patch>`. Branches that begin with `staging/` are locked and creation, modification and deletion of these branches is restricted to CSP members. The `Main` branch can only accept PRs from branches following this convention; Any other names will be rejected automatically during the PR checking process.
 
-Once the staging branch is merged into `main`, it should be deleted.
+Once the staging branch is merged into `Main`, it should be deleted.
 
-### [main](https://github.com/magnopus-opensource/connected-spaces-platform/tree/main)
+### [Main](https://github.com/magnopus-opensource/connected-spaces-platform/tree/Main)
 
-The `main` branch is used exclusively for hosting release versions of the Connected Spaces Platform library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. PR checks do not run on this branch.
+The `Main` branch is used exclusively for hosting release versions of the Connected Spaces Platform library. It contains the code for the latest stable release, and tags are created against this branch to mark release builds. PR checks do not run on this branch.
 
 ### Development Branches
 
@@ -54,12 +54,12 @@ This means that fixes should not appear in a feature branch, and should instead 
 
 When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by creating a branch based off of the `develop` branch using the naming convention mentioned previously (ie `staging/*`). Further changes can be pushed from `develop` via PR to the new staging branch to iterate on the release candidate.
 
-**PRs for merging staging branches into the `main` branch should be merged using a regular merge commit, NOT `Squash` or `Rebase`!**
+**PRs for merging staging branches into the `Main` branch should be merged using a regular merge commit, NOT `Squash` or `Rebase`!**
 
 
 ### Release Deployment
 
-Once the staging branch has been deemed to be stable and fulfil its goals (stability, feature requirements, etc) it is merged into `main` via PR. After merging, a publish is kicked off on TeamCity. This will create a new tag for the release on the `main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs.
+Once the staging branch has been deemed to be stable and fulfil its goals (stability, feature requirements, etc) it is merged into `Main` via PR. After merging, a publish is kicked off on TeamCity. This will create a new tag for the release on the `Main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs.
 
 ### Maintenance and Hotfixes
 
@@ -82,5 +82,5 @@ Below are some example scenarios illustrating how the process and workflow works
 
 1. Create a branch based on `develop` named using the convention `staging/*`
 2. If there are later changes in `develop` that are needed for the release, more PRs can be iteratively submitted to the same branch
-3. Once validated as a stable and complete release candidate, a PR is made to move `staging/*` into `main`.
-4. Once merged into `main`, a tag is applied to mark the version, and builds are made of the associated packages.
+3. Once validated as a stable and complete release candidate, a PR is made to move `staging/*` into `Main`.
+4. Once merged into `Main`, a tag is applied to mark the version, and builds are made of the associated packages.
