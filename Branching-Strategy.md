@@ -13,6 +13,8 @@ The develop branch serves as the primary branch for ongoing development. It is l
 
 When preparing for a new release, a new staging branch is created based off the current `develop` branch. Naming of these staging branches are enforced and must follow the pattern `staging/v<Major>.<Minor>.<Patch>`. Branches that begin with `staging/` are locked and creation, modification and deletion of these branches is restricted to CSP members. The `Main` branch can only accept PRs from branches following this convention; Any other names will be rejected automatically during the PR checking process.
 
+As part of the `Main` branch rulesets, we have restricted the ability to create, update and delete. This means that only members of the Connected Spaces Team are able to merge `staging/` PRs to 'Main'.
+
 Once the staging branch is merged into `Main`, it should be deleted.
 
 ### [Main](https://github.com/magnopus-opensource/connected-spaces-platform/tree/Main)
