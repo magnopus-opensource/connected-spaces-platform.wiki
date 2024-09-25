@@ -14,6 +14,10 @@ This script will install the Windows Package Manager Chocolatey and the followin
 
 ***
 
+Once the prerequisites have been installed, please set your custom install path for **clang-format** in Visual Studio.
+This can be set via the Options menu here - Text Editor > C/C++ > Code Style > Formatting.
+Check the last option for `Use custom path to clang-format.exe` and then click browse to locate the executable in your llvm installation folder.
+
 Additionally, you will also need two specific SDK versions:
 * Windows SDK version 1809 (10.0.17763.0) - Required to build the C++ code.
 
