@@ -1,6 +1,4 @@
 
-The Connected Spaces Platform team uses a branching strategy initially inspired by the [GitFlow](#gitflow) branching methodology to streamline the development process and ensure a structured workflow. There have been iterations made to this original strategy to support the process as the team wish for it to work. Therefore, it cannot be directly compared with GitFlow.
-
 This document outlines the branching strategy as defined by the team.
 
 ## Branches
@@ -8,14 +6,6 @@ This document outlines the branching strategy as defined by the team.
 ### [develop](https://github.com/magnopus-opensource/connected-spaces-platform/tree/develop)
 
 The develop branch serves as the primary branch for ongoing development. It is locked to prevent direct commits. As such, any new features and fixes must go through the Pull Request (PR) approval process before landing in this branch. PRs at this level undergo build checks and tests, and require 2 review approvals to pass. PRs targeting `develop` should use the `Squash and merge` option in GitHub when the PR contains multiple commits to keep commit history clean. When doing so, please leave the commit description in its auto-generated form, as this helps generate correct changelog notes.
-
-### staging/*
-
-When preparing for a new release, a new staging branch is created based off the current `develop` branch. Naming of these staging branches are enforced and must follow the pattern `staging/v<Major>.<Minor>.<Patch>`. Branches that begin with `staging/` are locked and creation, modification and deletion of these branches is restricted to CSP members. The `Main` branch can only accept PRs from branches following this convention; Any other names will be rejected automatically during the PR checking process.
-
-As part of the `Main` branch rulesets, we have restricted the ability to create, update and delete. This means that only members of the Connected Spaces Team are able to merge `staging/` PRs to 'Main'.
-
-Once the staging branch is merged into `Main`, it should be deleted.
 
 ### [Main](https://github.com/magnopus-opensource/connected-spaces-platform/tree/Main)
 
@@ -54,18 +44,18 @@ This means that fixes should not appear in a feature branch, and should instead 
 
 ### Release Preparation
 
-When the `develop` branch reaches a stable state with the desired set of features and fixes, a release candidate is prepared by creating a branch based off of the `develop` branch using the naming convention mentioned previously (ie `staging/*`). Further changes can be pushed from `develop` via PR to the new staging branch to iterate on the release candidate.
+When the `develop` branch reaches a stable state with the desired set of features and fixes, it is merged into `Main` via PR.
 
-**PRs for merging staging branches into the `Main` branch should be merged using a regular merge commit, NOT `Squash` or `Rebase`!**
+**PRs for merging the develop branch into the `Main` branch should be merged using a regular merge commit, NOT `Squash` or `Rebase`!**
 
 
 ### Release Deployment
 
-Once the staging branch has been deemed to be stable and fulfil its goals (stability, feature requirements, etc) it is merged into `Main` via PR. After merging, a publish is kicked off on TeamCity. This will create a new tag for the release on the `Main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs.
+After merging to `Main`, a publish is triggered on TeamCity. This will create a new tag for the release on the `Main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs.
 
 ### Maintenance and Hotfixes
 
-If any critical issues arise in a release version, a hotfix must be created as a fix branch and merged into the `develop` branch, then go through `staging/*`as per any other release, with a relevant version number increment.
+If any critical issues arise in a release version, a hotfix must be created as a fix branch and merged into the `develop` branch, then go through the standard release process, with a relevant version number increment.
 
 ## Examples
 
@@ -82,7 +72,5 @@ Below are some example scenarios illustrating how the process and workflow works
 
 ### Making a new release version
 
-1. Create a branch based on `develop` named using the convention `staging/*`
-2. If there are later changes in `develop` that are needed for the release, more PRs can be iteratively submitted to the same branch
-3. Once validated as a stable and complete release candidate, a PR is made to move `staging/*` into `Main`.
-4. Once merged into `Main`, a tag is applied to mark the version, and builds are made of the associated packages.
+1. Once `develop` has been validated as stable and complete, a PR is made to merge into `Main`.
+2. Once merged into `Main`, a tag is applied to mark the version, and builds are made of the associated packages.
