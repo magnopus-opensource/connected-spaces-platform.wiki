@@ -24,8 +24,6 @@ Additionally, you will also need two specific SDK versions:
 
 * .Net Developer Pack 4.7.1 - required to load and build the C# tests.
 
-If you have installed MS Visual Studio 2019/2017, you can get these from the installer.
-
 These SDK versions are not available from within VS 2022 and will need to be downloaded directly:
 
 Windows SDK: https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/ search the page for "1809"
