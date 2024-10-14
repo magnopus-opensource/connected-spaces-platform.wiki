@@ -2,6 +2,7 @@ This page details how to Build foundation locally and build the C++ DLLs.
 
 ## Prerequisites 
 
+The CSP solution targets Visual Studio 2022 by default.
 
 Windows: Please run the install script "install_prerequisites.ps1" in PowerShell as administrator.
 This script will install the Windows Package Manager Chocolatey and the following packages:
@@ -25,7 +26,7 @@ Additionally, you will also need two specific SDK versions:
 
 If you have installed MS Visual Studio 2019/2017, you can get these from the installer.
 
-If you have installed MS Visual Studio 2022, then these will not be available and will need downloaded directly:
+These SDK versions are not available from within VS 2022 and will need to be downloaded directly:
 
 Windows SDK: https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/ search the page for "1809"
 
@@ -35,7 +36,7 @@ or use chocolatey: `choco install windows-sdk-10-version-1809-all`
 
 or use chocolatey: `choco install netfx-4.7.1`
 
-Note that if you are running VS2022, you will also need to install the MSVC build tools v142 as an individual component in the Visual Studio Installer.
+You will also need to install the MSVC build tools v142 as an individual component in the Visual Studio Installer.
 
 ## Running docker-desktop with WSL2 (Windows)
 Windows: Docker-Desktop is known to have issues with WSL so some further steps are needed to function as expected
