@@ -48,10 +48,14 @@ When the `develop` branch reaches a stable state with the desired set of feature
 
 **PRs for merging the develop branch into the `Main` branch should be merged using a regular merge commit, NOT `Squash` or `Rebase`!**
 
+After merging to `Main`, the `Main` branch will not be one commit ahead of `develop`. To resolve this, you must rebase `Main` onto `develop` via the command line using the following:
+1. `git checkout Main`
+2. `git pull`
+3. `git checkout develop`
+4. `git rebase Main`
 
 ### Release Deployment
-
-After merging to `Main`, a publish is triggered on TeamCity. This will create a new tag for the release on the `Main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs.
+New CSP packages are published via the `Publish CSP` deploy step on Team City. This will create a new tag for the release on the `Main` branch, create a new GitHub release and push build artifacts, and publish new `CSP for Unity` and `CSP for Web` NPM packages to npmjs. 
 
 ### Maintenance and Hotfixes
 
