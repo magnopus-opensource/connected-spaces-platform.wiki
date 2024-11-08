@@ -17,6 +17,7 @@ WASM
 ``` 
 <main test account email> <main test account password> 
 <alt test account email> <alt test account password> 
+<oko.tests account email> <oko.tests account password>
 ```
 
 > **Accounts created for the OKO_TESTS tenant **do not** have to be verified upon account creation).
