@@ -15,7 +15,7 @@ This guide explains how to debug Foundation for Web using Google Chrome.
 8. Open the developer console (ctrl + shift + I).
 9. Wait for a message similar to `[C/C++ DevTools Support (DWARF)] Loaded debug symbols for https://odev.magnoverse.space/b95515fc8363ec3f.wasm, found 1382 source file(s)`.
 10. Click the `Sources` tab in the developer console.
-11. Navigate to any file by expanding `file://`, then `<your_foundation_repo_path>` in the Page sidebar on the left and locating your file, or by pressing Ctrl + P and typing the file name.
+11. Navigate to any file by expanding `file://`, then `<your_csp_repo_path>` in the Page sidebar on the left and locating your file, or by pressing Ctrl + P and typing the file name.
 12. You can now set any breakpoints you want and inspect call stack and variable values on the right.
 
 ## Tips
