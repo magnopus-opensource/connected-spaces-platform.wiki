@@ -10,8 +10,8 @@ This guide explains how to debug Foundation for Web using Google Chrome.
 3. Go to the settings page for C/C++ DevTools Support (chrome-extension://pdcpmagijalfljmkmjngeonclgbbannb/ExtensionOptions.html).
 4. Under `Path substitutions`, click `Add path substitution`.
 5. In the first text box, enter `/src/`.
-6. In the second text box, enter the path to your local Olympus Foundation repository clone.
-7. Navigate to your web client application that uses Foundation in Chrome.
+6. In the second text box, enter the path to your local CSP repository clone.
+7. Navigate to your web client application that uses CSP in Chrome.
 8. Open the developer console (ctrl + shift + I).
 9. Wait for a message similar to `[C/C++ DevTools Support (DWARF)] Loaded debug symbols for https://odev.magnoverse.space/b95515fc8363ec3f.wasm, found 1382 source file(s)`.
 10. Click the `Sources` tab in the developer console.
